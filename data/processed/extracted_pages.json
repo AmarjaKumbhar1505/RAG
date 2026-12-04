@@ -1,0 +1,408 @@
+[
+    {
+        "page_number": 1,
+        "text": "ENTERPRISE UTILITY SUMMARY BILL\nParent Account: PARENT-1001\nBilling Period: November 2026\nDocument Type: Consolidated Electricity Invoice\nDataset: Synthetic learning and testing data",
+        "character_count": 182,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 2,
+        "text": "CONSOLIDATED BILLING SUMMARY\nDescription\nValue\nParent Account\nPARENT-1001\nBilling Period\nNovember 2026\nChild Accounts\n100\nTotal Consumption\n273,174 kWh\nConsolidated Amount\nRs. 2,790,174.24\nChild Account Overview\nAccount ID\nLocation\nUnits\nAmount\nCHILD-001\nPune Plant\n704\n7,462.14\nCHILD-002\nMumbai Office\n2,506\n25,625.46\nCHILD-003\nNashik Unit\n1,643\n16,925.58\nCHILD-004\nKolhapur Unit\n4,967\n50,434.02\nCHILD-005\nNagpur Warehouse\n3,956\n40,241.46\nCHILD-006\nAurangabad Facility\n744\n7,865.34\nCHILD-007\nSatara Branch\n2,291\n23,458.26\nCHILD-008\nThane Office\n4,639\n47,126.94\nCHILD-009\nSolapur Unit\n717\n7,594.02\nCHILD-010\nSangli Facility\n2,128\n21,814.38\nCHILD-011\nPune Plant\n3,936\n40,039.86\nCHILD-012\nMumbai Office\n4,179\n42,490.14\nCHILD-013\nNashik Unit\n2,778\n28,366.38\nCHILD-014\nKolhapur Unit\n1,807\n18,581.22\nCHILD-015\nNagpur Warehouse\n3,287\n33,499.62\nCHILD-016\nAurangabad Facility\n1,773\n18,235.98\nCHILD-017\nSatara Branch\n3,257\n33,197.22\nCHILD-018\nThane Office\n1,259\n13,056.54\nCHILD-019\nSolapur Unit\n1,292\n13,390.02",
+        "character_count": 1001,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 3,
+        "text": "Account ID\nLocation\nUnits\nAmount\nCHILD-020\nSangli Facility\n3,317\n33,802.02\nCHILD-021\nPune Plant\n2,666\n27,238.26\nCHILD-022\nMumbai Office\n4,263\n43,335.18\nCHILD-023\nNashik Unit\n1,522\n15,708.42\nCHILD-024\nKolhapur Unit\n1,145\n11,909.10\nCHILD-025\nNagpur Warehouse\n2,901\n29,607.06\nCHILD-026\nAurangabad Facility\n2,075\n21,283.50\nCHILD-027\nSatara Branch\n875\n9,187.50\nCHILD-028\nThane Office\n2,870\n29,297.10\nCHILD-029\nSolapur Unit\n2,407\n24,629.22\nCHILD-030\nSangli Facility\n3,613\n36,783.18\nCHILD-031\nPune Plant\n4,214\n42,842.94\nCHILD-032\nMumbai Office\n1,832\n18,833.22\nCHILD-033\nNashik Unit\n3,410\n34,740.30\nCHILD-034\nKolhapur Unit\n2,687\n27,451.62\nCHILD-035\nNagpur Warehouse\n1,901\n19,527.06\nCHILD-036\nAurangabad Facility\n2,505\n25,617.90\nCHILD-037\nSatara Branch\n4,286\n43,567.86\nCHILD-038\nThane Office\n2,711\n27,691.86\nCHILD-039\nSolapur Unit\n2,299\n23,539.74\nCHILD-040\nSangli Facility\n958\n10,020.78\nCHILD-041\nPune Plant\n762\n8,047.62\nCHILD-042\nMumbai Office\n3,786\n38,527.86\nCHILD-043\nNashik Unit\n1,042\n10,870.02\nCHILD-044\nKolhapur Unit\n3,077\n31,382.82\nCHILD-045\nNagpur Warehouse\n4,589\n46,622.94\nCHILD-046\nAurangabad Facility\n4,258\n43,284.78\nCHILD-047\nSatara Branch\n2,669\n27,269.34\nCHILD-048\nThane Office\n2,520\n25,769.10\nCHILD-049\nSolapur Unit\n4,915\n49,910.70",
+        "character_count": 1236,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 4,
+        "text": "Account ID\nLocation\nUnits\nAmount\nCHILD-050\nSangli Facility\n4,009\n40,776.54\nCHILD-051\nPune Plant\n3,771\n38,376.66\nCHILD-052\nMumbai Office\n2,296\n23,508.66\nCHILD-053\nNashik Unit\n4,674\n47,479.74\nCHILD-054\nKolhapur Unit\n1,244\n12,905.34\nCHILD-055\nNagpur Warehouse\n1,398\n14,455.98\nCHILD-056\nAurangabad Facility\n1,810\n18,612.30\nCHILD-057\nSatara Branch\n1,020\n10,649.10\nCHILD-058\nThane Office\n3,626\n36,915.06\nCHILD-059\nSolapur Unit\n4,334\n44,052.54\nCHILD-060\nSangli Facility\n2,559\n26,160.54\nCHILD-061\nPune Plant\n594\n6,353.34\nCHILD-062\nMumbai Office\n4,898\n49,735.98\nCHILD-063\nNashik Unit\n3,286\n33,487.86\nCHILD-064\nKolhapur Unit\n2,904\n29,638.14\nCHILD-065\nNagpur Warehouse\n1,795\n18,461.10\nCHILD-066\nAurangabad Facility\n526\n5,667.06\nCHILD-067\nSatara Branch\n4,600\n46,735.50\nCHILD-068\nThane Office\n4,658\n47,316.78\nCHILD-069\nSolapur Unit\n2,944\n30,041.34\nCHILD-070\nSangli Facility\n2,129\n21,826.14\nCHILD-071\nPune Plant\n3,563\n36,279.18\nCHILD-072\nMumbai Office\n4,918\n49,937.58\nCHILD-073\nNashik Unit\n504\n5,446.14\nCHILD-074\nKolhapur Unit\n3,155\n32,169.90\nCHILD-075\nNagpur Warehouse\n659\n7,008.54\nCHILD-076\nAurangabad Facility\n3,473\n35,371.98\nCHILD-077\nSatara Branch\n2,461\n25,171.86\nCHILD-078\nThane Office\n2,473\n25,291.98\nCHILD-079\nSolapur Unit\n1,145\n11,909.10",
+        "character_count": 1232,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 5,
+        "text": "Account ID\nLocation\nUnits\nAmount\nCHILD-080\nSangli Facility\n4,481\n45,533.46\nCHILD-081\nPune Plant\n4,863\n49,383.18\nCHILD-082\nMumbai Office\n1,551\n15,999.06\nCHILD-083\nNashik Unit\n1,852\n19,034.82\nCHILD-084\nKolhapur Unit\n4,822\n48,972.42\nCHILD-085\nNagpur Warehouse\n3,966\n40,342.26\nCHILD-086\nAurangabad Facility\n4,917\n49,930.02\nCHILD-087\nSatara Branch\n3,053\n31,138.38\nCHILD-088\nThane Office\n3,559\n36,240.54\nCHILD-089\nSolapur Unit\n4,739\n48,134.94\nCHILD-090\nSangli Facility\n1,491\n15,394.26\nCHILD-091\nPune Plant\n2,340\n23,954.70\nCHILD-092\nMumbai Office\n3,269\n33,317.34\nCHILD-093\nNashik Unit\n2,385\n24,408.30\nCHILD-094\nKolhapur Unit\n2,304\n23,590.14\nCHILD-095\nNagpur Warehouse\n1,081\n11,261.46\nCHILD-096\nAurangabad Facility\n2,375\n24,307.50\nCHILD-097\nSatara Branch\n757\n7,997.22\nCHILD-098\nThane Office\n1,080\n11,253.90\nCHILD-099\nSolapur Unit\n2,449\n25,051.74\nCHILD-100\nSangli Facility\n4,476\n45,483.06",
+        "character_count": 879,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 6,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 1\nAccount: CHILD-001 - Pune Plant\nField\nValue\nPrevious Reading\n17296 kWh\nCurrent Reading\n18000 kWh\nTotal Units\n704 kWh\nPeak Units\n422 kWh\nOff-Peak Units\n282 kWh\nPeak Charges\nRs. 4,220.00\nOff-Peak Charges\nRs. 1,692.00\nFuel Charges\nRs. 844.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 355.34\nTotal Amount\nRs. 7,462.14\nAccount: CHILD-002 - Mumbai Office\nField\nValue\nPrevious Reading\n28024 kWh\nCurrent Reading\n30530 kWh\nTotal Units\n2506 kWh\nPeak Units\n1503 kWh\nOff-Peak Units\n1003 kWh\nPeak Charges\nRs. 15,030.00\nOff-Peak Charges\nRs. 6,018.00\nFuel Charges\nRs. 3,007.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,220.26\nTotal Amount\nRs. 25,625.46",
+        "character_count": 706,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 7,
+        "text": "Account: CHILD-003 - Nashik Unit\nField\nValue\nPrevious Reading\n24628 kWh\nCurrent Reading\n26271 kWh\nTotal Units\n1643 kWh\nPeak Units\n985 kWh\nOff-Peak Units\n658 kWh\nPeak Charges\nRs. 9,850.00\nOff-Peak Charges\nRs. 3,948.00\nFuel Charges\nRs. 1,971.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 805.98\nTotal Amount\nRs. 16,925.58\nAccount: CHILD-004 - Kolhapur Unit\nField\nValue\nPrevious Reading\n16717 kWh\nCurrent Reading\n21684 kWh\nTotal Units\n4967 kWh\nPeak Units\n2980 kWh\nOff-Peak Units\n1987 kWh\nPeak Charges\nRs. 29,800.00\nOff-Peak Charges\nRs. 11,922.00\nFuel Charges\nRs. 5,960.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,401.62\nTotal Amount\nRs. 50,434.02",
+        "character_count": 681,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 8,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 2\nAccount: CHILD-005 - Nagpur Warehouse\nField\nValue\nPrevious Reading\n15697 kWh\nCurrent Reading\n19653 kWh\nTotal Units\n3956 kWh\nPeak Units\n2373 kWh\nOff-Peak Units\n1583 kWh\nPeak Charges\nRs. 23,730.00\nOff-Peak Charges\nRs. 9,498.00\nFuel Charges\nRs. 4,747.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,916.26\nTotal Amount\nRs. 40,241.46\nAccount: CHILD-006 - Aurangabad Facility\nField\nValue\nPrevious Reading\n12082 kWh\nCurrent Reading\n12826 kWh\nTotal Units\n744 kWh\nPeak Units\n446 kWh\nOff-Peak Units\n298 kWh\nPeak Charges\nRs. 4,460.00\nOff-Peak Charges\nRs. 1,788.00\nFuel Charges\nRs. 892.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 374.54\nTotal Amount\nRs. 7,865.34",
+        "character_count": 718,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 9,
+        "text": "Account: CHILD-007 - Satara Branch\nField\nValue\nPrevious Reading\n16140 kWh\nCurrent Reading\n18431 kWh\nTotal Units\n2291 kWh\nPeak Units\n1374 kWh\nOff-Peak Units\n917 kWh\nPeak Charges\nRs. 13,740.00\nOff-Peak Charges\nRs. 5,502.00\nFuel Charges\nRs. 2,749.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,117.06\nTotal Amount\nRs. 23,458.26\nAccount: CHILD-008 - Thane Office\nField\nValue\nPrevious Reading\n25247 kWh\nCurrent Reading\n29886 kWh\nTotal Units\n4639 kWh\nPeak Units\n2783 kWh\nOff-Peak Units\n1856 kWh\nPeak Charges\nRs. 27,830.00\nOff-Peak Charges\nRs. 11,136.00\nFuel Charges\nRs. 5,566.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,244.14\nTotal Amount\nRs. 47,126.94",
+        "character_count": 686,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 10,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 3\nAccount: CHILD-009 - Solapur Unit\nField\nValue\nPrevious Reading\n49453 kWh\nCurrent Reading\n50170 kWh\nTotal Units\n717 kWh\nPeak Units\n430 kWh\nOff-Peak Units\n287 kWh\nPeak Charges\nRs. 4,300.00\nOff-Peak Charges\nRs. 1,722.00\nFuel Charges\nRs. 860.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 361.62\nTotal Amount\nRs. 7,594.02\nAccount: CHILD-010 - Sangli Facility\nField\nValue\nPrevious Reading\n46781 kWh\nCurrent Reading\n48909 kWh\nTotal Units\n2128 kWh\nPeak Units\n1276 kWh\nOff-Peak Units\n852 kWh\nPeak Charges\nRs. 12,760.00\nOff-Peak Charges\nRs. 5,112.00\nFuel Charges\nRs. 2,553.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,038.78\nTotal Amount\nRs. 21,814.38",
+        "character_count": 709,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 11,
+        "text": "Account: CHILD-011 - Pune Plant\nField\nValue\nPrevious Reading\n45713 kWh\nCurrent Reading\n49649 kWh\nTotal Units\n3936 kWh\nPeak Units\n2361 kWh\nOff-Peak Units\n1575 kWh\nPeak Charges\nRs. 23,610.00\nOff-Peak Charges\nRs. 9,450.00\nFuel Charges\nRs. 4,723.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,906.66\nTotal Amount\nRs. 40,039.86\nAccount: CHILD-012 - Mumbai Office\nField\nValue\nPrevious Reading\n24446 kWh\nCurrent Reading\n28625 kWh\nTotal Units\n4179 kWh\nPeak Units\n2507 kWh\nOff-Peak Units\n1672 kWh\nPeak Charges\nRs. 25,070.00\nOff-Peak Charges\nRs. 10,032.00\nFuel Charges\nRs. 5,014.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,023.34\nTotal Amount\nRs. 42,490.14",
+        "character_count": 685,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 12,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 4\nAccount: CHILD-013 - Nashik Unit\nField\nValue\nPrevious Reading\n48618 kWh\nCurrent Reading\n51396 kWh\nTotal Units\n2778 kWh\nPeak Units\n1666 kWh\nOff-Peak Units\n1112 kWh\nPeak Charges\nRs. 16,660.00\nOff-Peak Charges\nRs. 6,672.00\nFuel Charges\nRs. 3,333.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,350.78\nTotal Amount\nRs. 28,366.38\nAccount: CHILD-014 - Kolhapur Unit\nField\nValue\nPrevious Reading\n10425 kWh\nCurrent Reading\n12232 kWh\nTotal Units\n1807 kWh\nPeak Units\n1084 kWh\nOff-Peak Units\n723 kWh\nPeak Charges\nRs. 10,840.00\nOff-Peak Charges\nRs. 4,338.00\nFuel Charges\nRs. 2,168.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 884.82\nTotal Amount\nRs. 18,581.22",
+        "character_count": 713,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 13,
+        "text": "Account: CHILD-015 - Nagpur Warehouse\nField\nValue\nPrevious Reading\n37696 kWh\nCurrent Reading\n40983 kWh\nTotal Units\n3287 kWh\nPeak Units\n1972 kWh\nOff-Peak Units\n1315 kWh\nPeak Charges\nRs. 19,720.00\nOff-Peak Charges\nRs. 7,890.00\nFuel Charges\nRs. 3,944.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,595.22\nTotal Amount\nRs. 33,499.62\nAccount: CHILD-016 - Aurangabad Facility\nField\nValue\nPrevious Reading\n28210 kWh\nCurrent Reading\n29983 kWh\nTotal Units\n1773 kWh\nPeak Units\n1063 kWh\nOff-Peak Units\n710 kWh\nPeak Charges\nRs. 10,630.00\nOff-Peak Charges\nRs. 4,260.00\nFuel Charges\nRs. 2,127.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 868.38\nTotal Amount\nRs. 18,235.98",
+        "character_count": 693,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 14,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 5\nAccount: CHILD-017 - Satara Branch\nField\nValue\nPrevious Reading\n24110 kWh\nCurrent Reading\n27367 kWh\nTotal Units\n3257 kWh\nPeak Units\n1954 kWh\nOff-Peak Units\n1303 kWh\nPeak Charges\nRs. 19,540.00\nOff-Peak Charges\nRs. 7,818.00\nFuel Charges\nRs. 3,908.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,580.82\nTotal Amount\nRs. 33,197.22\nAccount: CHILD-018 - Thane Office\nField\nValue\nPrevious Reading\n16698 kWh\nCurrent Reading\n17957 kWh\nTotal Units\n1259 kWh\nPeak Units\n755 kWh\nOff-Peak Units\n504 kWh\nPeak Charges\nRs. 7,550.00\nOff-Peak Charges\nRs. 3,024.00\nFuel Charges\nRs. 1,510.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 621.74\nTotal Amount\nRs. 13,056.54",
+        "character_count": 712,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 15,
+        "text": "Account: CHILD-019 - Solapur Unit\nField\nValue\nPrevious Reading\n34898 kWh\nCurrent Reading\n36190 kWh\nTotal Units\n1292 kWh\nPeak Units\n775 kWh\nOff-Peak Units\n517 kWh\nPeak Charges\nRs. 7,750.00\nOff-Peak Charges\nRs. 3,102.00\nFuel Charges\nRs. 1,550.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 637.62\nTotal Amount\nRs. 13,390.02\nAccount: CHILD-020 - Sangli Facility\nField\nValue\nPrevious Reading\n33526 kWh\nCurrent Reading\n36843 kWh\nTotal Units\n3317 kWh\nPeak Units\n1990 kWh\nOff-Peak Units\n1327 kWh\nPeak Charges\nRs. 19,900.00\nOff-Peak Charges\nRs. 7,962.00\nFuel Charges\nRs. 3,980.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,609.62\nTotal Amount\nRs. 33,802.02",
+        "character_count": 683,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 16,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 6\nAccount: CHILD-021 - Pune Plant\nField\nValue\nPrevious Reading\n49565 kWh\nCurrent Reading\n52231 kWh\nTotal Units\n2666 kWh\nPeak Units\n1599 kWh\nOff-Peak Units\n1067 kWh\nPeak Charges\nRs. 15,990.00\nOff-Peak Charges\nRs. 6,402.00\nFuel Charges\nRs. 3,199.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,297.06\nTotal Amount\nRs. 27,238.26\nAccount: CHILD-022 - Mumbai Office\nField\nValue\nPrevious Reading\n12847 kWh\nCurrent Reading\n17110 kWh\nTotal Units\n4263 kWh\nPeak Units\n2557 kWh\nOff-Peak Units\n1706 kWh\nPeak Charges\nRs. 25,570.00\nOff-Peak Charges\nRs. 10,236.00\nFuel Charges\nRs. 5,115.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,063.58\nTotal Amount\nRs. 43,335.18",
+        "character_count": 716,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 17,
+        "text": "Account: CHILD-023 - Nashik Unit\nField\nValue\nPrevious Reading\n45142 kWh\nCurrent Reading\n46664 kWh\nTotal Units\n1522 kWh\nPeak Units\n913 kWh\nOff-Peak Units\n609 kWh\nPeak Charges\nRs. 9,130.00\nOff-Peak Charges\nRs. 3,654.00\nFuel Charges\nRs. 1,826.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 748.02\nTotal Amount\nRs. 15,708.42\nAccount: CHILD-024 - Kolhapur Unit\nField\nValue\nPrevious Reading\n34807 kWh\nCurrent Reading\n35952 kWh\nTotal Units\n1145 kWh\nPeak Units\n687 kWh\nOff-Peak Units\n458 kWh\nPeak Charges\nRs. 6,870.00\nOff-Peak Charges\nRs. 2,748.00\nFuel Charges\nRs. 1,374.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 567.10\nTotal Amount\nRs. 11,909.10",
+        "character_count": 675,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 18,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 7\nAccount: CHILD-025 - Nagpur Warehouse\nField\nValue\nPrevious Reading\n46178 kWh\nCurrent Reading\n49079 kWh\nTotal Units\n2901 kWh\nPeak Units\n1740 kWh\nOff-Peak Units\n1161 kWh\nPeak Charges\nRs. 17,400.00\nOff-Peak Charges\nRs. 6,966.00\nFuel Charges\nRs. 3,481.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,409.86\nTotal Amount\nRs. 29,607.06\nAccount: CHILD-026 - Aurangabad Facility\nField\nValue\nPrevious Reading\n33700 kWh\nCurrent Reading\n35775 kWh\nTotal Units\n2075 kWh\nPeak Units\n1245 kWh\nOff-Peak Units\n830 kWh\nPeak Charges\nRs. 12,450.00\nOff-Peak Charges\nRs. 4,980.00\nFuel Charges\nRs. 2,490.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,013.50\nTotal Amount\nRs. 21,283.50",
+        "character_count": 726,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 19,
+        "text": "Account: CHILD-027 - Satara Branch\nField\nValue\nPrevious Reading\n14558 kWh\nCurrent Reading\n15433 kWh\nTotal Units\n875 kWh\nPeak Units\n525 kWh\nOff-Peak Units\n350 kWh\nPeak Charges\nRs. 5,250.00\nOff-Peak Charges\nRs. 2,100.00\nFuel Charges\nRs. 1,050.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 437.50\nTotal Amount\nRs. 9,187.50\nAccount: CHILD-028 - Thane Office\nField\nValue\nPrevious Reading\n24935 kWh\nCurrent Reading\n27805 kWh\nTotal Units\n2870 kWh\nPeak Units\n1722 kWh\nOff-Peak Units\n1148 kWh\nPeak Charges\nRs. 17,220.00\nOff-Peak Charges\nRs. 6,888.00\nFuel Charges\nRs. 3,444.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,395.10\nTotal Amount\nRs. 29,297.10",
+        "character_count": 679,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 20,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 8\nAccount: CHILD-029 - Solapur Unit\nField\nValue\nPrevious Reading\n15229 kWh\nCurrent Reading\n17636 kWh\nTotal Units\n2407 kWh\nPeak Units\n1444 kWh\nOff-Peak Units\n963 kWh\nPeak Charges\nRs. 14,440.00\nOff-Peak Charges\nRs. 5,778.00\nFuel Charges\nRs. 2,888.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,172.82\nTotal Amount\nRs. 24,629.22\nAccount: CHILD-030 - Sangli Facility\nField\nValue\nPrevious Reading\n16619 kWh\nCurrent Reading\n20232 kWh\nTotal Units\n3613 kWh\nPeak Units\n2167 kWh\nOff-Peak Units\n1446 kWh\nPeak Charges\nRs. 21,670.00\nOff-Peak Charges\nRs. 8,676.00\nFuel Charges\nRs. 4,335.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,751.58\nTotal Amount\nRs. 36,783.18",
+        "character_count": 718,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 21,
+        "text": "Account: CHILD-031 - Pune Plant\nField\nValue\nPrevious Reading\n28217 kWh\nCurrent Reading\n32431 kWh\nTotal Units\n4214 kWh\nPeak Units\n2528 kWh\nOff-Peak Units\n1686 kWh\nPeak Charges\nRs. 25,280.00\nOff-Peak Charges\nRs. 10,116.00\nFuel Charges\nRs. 5,056.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,040.14\nTotal Amount\nRs. 42,842.94\nAccount: CHILD-032 - Mumbai Office\nField\nValue\nPrevious Reading\n33909 kWh\nCurrent Reading\n35741 kWh\nTotal Units\n1832 kWh\nPeak Units\n1099 kWh\nOff-Peak Units\n733 kWh\nPeak Charges\nRs. 10,990.00\nOff-Peak Charges\nRs. 4,398.00\nFuel Charges\nRs. 2,198.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 896.82\nTotal Amount\nRs. 18,833.22",
+        "character_count": 682,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 22,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 9\nAccount: CHILD-033 - Nashik Unit\nField\nValue\nPrevious Reading\n34260 kWh\nCurrent Reading\n37670 kWh\nTotal Units\n3410 kWh\nPeak Units\n2046 kWh\nOff-Peak Units\n1364 kWh\nPeak Charges\nRs. 20,460.00\nOff-Peak Charges\nRs. 8,184.00\nFuel Charges\nRs. 4,092.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,654.30\nTotal Amount\nRs. 34,740.30\nAccount: CHILD-034 - Kolhapur Unit\nField\nValue\nPrevious Reading\n23730 kWh\nCurrent Reading\n26417 kWh\nTotal Units\n2687 kWh\nPeak Units\n1612 kWh\nOff-Peak Units\n1075 kWh\nPeak Charges\nRs. 16,120.00\nOff-Peak Charges\nRs. 6,450.00\nFuel Charges\nRs. 3,224.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,307.22\nTotal Amount\nRs. 27,451.62",
+        "character_count": 716,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 23,
+        "text": "Account: CHILD-035 - Nagpur Warehouse\nField\nValue\nPrevious Reading\n14679 kWh\nCurrent Reading\n16580 kWh\nTotal Units\n1901 kWh\nPeak Units\n1140 kWh\nOff-Peak Units\n761 kWh\nPeak Charges\nRs. 11,400.00\nOff-Peak Charges\nRs. 4,566.00\nFuel Charges\nRs. 2,281.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 929.86\nTotal Amount\nRs. 19,527.06\nAccount: CHILD-036 - Aurangabad Facility\nField\nValue\nPrevious Reading\n45005 kWh\nCurrent Reading\n47510 kWh\nTotal Units\n2505 kWh\nPeak Units\n1503 kWh\nOff-Peak Units\n1002 kWh\nPeak Charges\nRs. 15,030.00\nOff-Peak Charges\nRs. 6,012.00\nFuel Charges\nRs. 3,006.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,219.90\nTotal Amount\nRs. 25,617.90",
+        "character_count": 693,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 24,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 10\nAccount: CHILD-037 - Satara Branch\nField\nValue\nPrevious Reading\n20708 kWh\nCurrent Reading\n24994 kWh\nTotal Units\n4286 kWh\nPeak Units\n2571 kWh\nOff-Peak Units\n1715 kWh\nPeak Charges\nRs. 25,710.00\nOff-Peak Charges\nRs. 10,290.00\nFuel Charges\nRs. 5,143.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,074.66\nTotal Amount\nRs. 43,567.86\nAccount: CHILD-038 - Thane Office\nField\nValue\nPrevious Reading\n34867 kWh\nCurrent Reading\n37578 kWh\nTotal Units\n2711 kWh\nPeak Units\n1626 kWh\nOff-Peak Units\n1085 kWh\nPeak Charges\nRs. 16,260.00\nOff-Peak Charges\nRs. 6,510.00\nFuel Charges\nRs. 3,253.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,318.66\nTotal Amount\nRs. 27,691.86",
+        "character_count": 719,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 25,
+        "text": "Account: CHILD-039 - Solapur Unit\nField\nValue\nPrevious Reading\n46500 kWh\nCurrent Reading\n48799 kWh\nTotal Units\n2299 kWh\nPeak Units\n1379 kWh\nOff-Peak Units\n920 kWh\nPeak Charges\nRs. 13,790.00\nOff-Peak Charges\nRs. 5,520.00\nFuel Charges\nRs. 2,758.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,120.94\nTotal Amount\nRs. 23,539.74\nAccount: CHILD-040 - Sangli Facility\nField\nValue\nPrevious Reading\n31252 kWh\nCurrent Reading\n32210 kWh\nTotal Units\n958 kWh\nPeak Units\n574 kWh\nOff-Peak Units\n384 kWh\nPeak Charges\nRs. 5,740.00\nOff-Peak Charges\nRs. 2,304.00\nFuel Charges\nRs. 1,149.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 477.18\nTotal Amount\nRs. 10,020.78",
+        "character_count": 681,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 26,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 11\nAccount: CHILD-041 - Pune Plant\nField\nValue\nPrevious Reading\n25010 kWh\nCurrent Reading\n25772 kWh\nTotal Units\n762 kWh\nPeak Units\n457 kWh\nOff-Peak Units\n305 kWh\nPeak Charges\nRs. 4,570.00\nOff-Peak Charges\nRs. 1,830.00\nFuel Charges\nRs. 914.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 383.22\nTotal Amount\nRs. 8,047.62\nAccount: CHILD-042 - Mumbai Office\nField\nValue\nPrevious Reading\n30673 kWh\nCurrent Reading\n34459 kWh\nTotal Units\n3786 kWh\nPeak Units\n2271 kWh\nOff-Peak Units\n1515 kWh\nPeak Charges\nRs. 22,710.00\nOff-Peak Charges\nRs. 9,090.00\nFuel Charges\nRs. 4,543.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,834.66\nTotal Amount\nRs. 38,527.86",
+        "character_count": 707,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 27,
+        "text": "Account: CHILD-043 - Nashik Unit\nField\nValue\nPrevious Reading\n27546 kWh\nCurrent Reading\n28588 kWh\nTotal Units\n1042 kWh\nPeak Units\n625 kWh\nOff-Peak Units\n417 kWh\nPeak Charges\nRs. 6,250.00\nOff-Peak Charges\nRs. 2,502.00\nFuel Charges\nRs. 1,250.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 517.62\nTotal Amount\nRs. 10,870.02\nAccount: CHILD-044 - Kolhapur Unit\nField\nValue\nPrevious Reading\n23826 kWh\nCurrent Reading\n26903 kWh\nTotal Units\n3077 kWh\nPeak Units\n1846 kWh\nOff-Peak Units\n1231 kWh\nPeak Charges\nRs. 18,460.00\nOff-Peak Charges\nRs. 7,386.00\nFuel Charges\nRs. 3,692.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,494.42\nTotal Amount\nRs. 31,382.82",
+        "character_count": 680,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 28,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 12\nAccount: CHILD-045 - Nagpur Warehouse\nField\nValue\nPrevious Reading\n23934 kWh\nCurrent Reading\n28523 kWh\nTotal Units\n4589 kWh\nPeak Units\n2753 kWh\nOff-Peak Units\n1836 kWh\nPeak Charges\nRs. 27,530.00\nOff-Peak Charges\nRs. 11,016.00\nFuel Charges\nRs. 5,506.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,220.14\nTotal Amount\nRs. 46,622.94\nAccount: CHILD-046 - Aurangabad Facility\nField\nValue\nPrevious Reading\n35928 kWh\nCurrent Reading\n40186 kWh\nTotal Units\n4258 kWh\nPeak Units\n2554 kWh\nOff-Peak Units\n1704 kWh\nPeak Charges\nRs. 25,540.00\nOff-Peak Charges\nRs. 10,224.00\nFuel Charges\nRs. 5,109.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,061.18\nTotal Amount\nRs. 43,284.78",
+        "character_count": 730,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 29,
+        "text": "Account: CHILD-047 - Satara Branch\nField\nValue\nPrevious Reading\n19363 kWh\nCurrent Reading\n22032 kWh\nTotal Units\n2669 kWh\nPeak Units\n1601 kWh\nOff-Peak Units\n1068 kWh\nPeak Charges\nRs. 16,010.00\nOff-Peak Charges\nRs. 6,408.00\nFuel Charges\nRs. 3,202.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,298.54\nTotal Amount\nRs. 27,269.34\nAccount: CHILD-048 - Thane Office\nField\nValue\nPrevious Reading\n19150 kWh\nCurrent Reading\n21670 kWh\nTotal Units\n2520 kWh\nPeak Units\n1512 kWh\nOff-Peak Units\n1008 kWh\nPeak Charges\nRs. 15,120.00\nOff-Peak Charges\nRs. 6,048.00\nFuel Charges\nRs. 3,024.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,227.10\nTotal Amount\nRs. 25,769.10",
+        "character_count": 686,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 30,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 13\nAccount: CHILD-049 - Solapur Unit\nField\nValue\nPrevious Reading\n46789 kWh\nCurrent Reading\n51704 kWh\nTotal Units\n4915 kWh\nPeak Units\n2949 kWh\nOff-Peak Units\n1966 kWh\nPeak Charges\nRs. 29,490.00\nOff-Peak Charges\nRs. 11,796.00\nFuel Charges\nRs. 5,898.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,376.70\nTotal Amount\nRs. 49,910.70\nAccount: CHILD-050 - Sangli Facility\nField\nValue\nPrevious Reading\n27219 kWh\nCurrent Reading\n31228 kWh\nTotal Units\n4009 kWh\nPeak Units\n2405 kWh\nOff-Peak Units\n1604 kWh\nPeak Charges\nRs. 24,050.00\nOff-Peak Charges\nRs. 9,624.00\nFuel Charges\nRs. 4,810.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,941.74\nTotal Amount\nRs. 40,776.54",
+        "character_count": 721,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 31,
+        "text": "Account: CHILD-051 - Pune Plant\nField\nValue\nPrevious Reading\n48242 kWh\nCurrent Reading\n52013 kWh\nTotal Units\n3771 kWh\nPeak Units\n2262 kWh\nOff-Peak Units\n1509 kWh\nPeak Charges\nRs. 22,620.00\nOff-Peak Charges\nRs. 9,054.00\nFuel Charges\nRs. 4,525.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,827.46\nTotal Amount\nRs. 38,376.66\nAccount: CHILD-052 - Mumbai Office\nField\nValue\nPrevious Reading\n33723 kWh\nCurrent Reading\n36019 kWh\nTotal Units\n2296 kWh\nPeak Units\n1377 kWh\nOff-Peak Units\n919 kWh\nPeak Charges\nRs. 13,770.00\nOff-Peak Charges\nRs. 5,514.00\nFuel Charges\nRs. 2,755.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,119.46\nTotal Amount\nRs. 23,508.66",
+        "character_count": 683,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 32,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 14\nAccount: CHILD-053 - Nashik Unit\nField\nValue\nPrevious Reading\n19065 kWh\nCurrent Reading\n23739 kWh\nTotal Units\n4674 kWh\nPeak Units\n2804 kWh\nOff-Peak Units\n1870 kWh\nPeak Charges\nRs. 28,040.00\nOff-Peak Charges\nRs. 11,220.00\nFuel Charges\nRs. 5,608.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,260.94\nTotal Amount\nRs. 47,479.74\nAccount: CHILD-054 - Kolhapur Unit\nField\nValue\nPrevious Reading\n42343 kWh\nCurrent Reading\n43587 kWh\nTotal Units\n1244 kWh\nPeak Units\n746 kWh\nOff-Peak Units\n498 kWh\nPeak Charges\nRs. 7,460.00\nOff-Peak Charges\nRs. 2,988.00\nFuel Charges\nRs. 1,492.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 614.54\nTotal Amount\nRs. 12,905.34",
+        "character_count": 713,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 33,
+        "text": "Account: CHILD-055 - Nagpur Warehouse\nField\nValue\nPrevious Reading\n13087 kWh\nCurrent Reading\n14485 kWh\nTotal Units\n1398 kWh\nPeak Units\n838 kWh\nOff-Peak Units\n560 kWh\nPeak Charges\nRs. 8,380.00\nOff-Peak Charges\nRs. 3,360.00\nFuel Charges\nRs. 1,677.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 688.38\nTotal Amount\nRs. 14,455.98\nAccount: CHILD-056 - Aurangabad Facility\nField\nValue\nPrevious Reading\n20016 kWh\nCurrent Reading\n21826 kWh\nTotal Units\n1810 kWh\nPeak Units\n1086 kWh\nOff-Peak Units\n724 kWh\nPeak Charges\nRs. 10,860.00\nOff-Peak Charges\nRs. 4,344.00\nFuel Charges\nRs. 2,172.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 886.30\nTotal Amount\nRs. 18,612.30",
+        "character_count": 688,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 34,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 15\nAccount: CHILD-057 - Satara Branch\nField\nValue\nPrevious Reading\n37666 kWh\nCurrent Reading\n38686 kWh\nTotal Units\n1020 kWh\nPeak Units\n612 kWh\nOff-Peak Units\n408 kWh\nPeak Charges\nRs. 6,120.00\nOff-Peak Charges\nRs. 2,448.00\nFuel Charges\nRs. 1,224.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 507.10\nTotal Amount\nRs. 10,649.10\nAccount: CHILD-058 - Thane Office\nField\nValue\nPrevious Reading\n35216 kWh\nCurrent Reading\n38842 kWh\nTotal Units\n3626 kWh\nPeak Units\n2175 kWh\nOff-Peak Units\n1451 kWh\nPeak Charges\nRs. 21,750.00\nOff-Peak Charges\nRs. 8,706.00\nFuel Charges\nRs. 4,351.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,757.86\nTotal Amount\nRs. 36,915.06",
+        "character_count": 713,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 35,
+        "text": "Account: CHILD-059 - Solapur Unit\nField\nValue\nPrevious Reading\n49052 kWh\nCurrent Reading\n53386 kWh\nTotal Units\n4334 kWh\nPeak Units\n2600 kWh\nOff-Peak Units\n1734 kWh\nPeak Charges\nRs. 26,000.00\nOff-Peak Charges\nRs. 10,404.00\nFuel Charges\nRs. 5,200.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,097.74\nTotal Amount\nRs. 44,052.54\nAccount: CHILD-060 - Sangli Facility\nField\nValue\nPrevious Reading\n44676 kWh\nCurrent Reading\n47235 kWh\nTotal Units\n2559 kWh\nPeak Units\n1535 kWh\nOff-Peak Units\n1024 kWh\nPeak Charges\nRs. 15,350.00\nOff-Peak Charges\nRs. 6,144.00\nFuel Charges\nRs. 3,070.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,245.74\nTotal Amount\nRs. 26,160.54",
+        "character_count": 689,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 36,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 16\nAccount: CHILD-061 - Pune Plant\nField\nValue\nPrevious Reading\n46256 kWh\nCurrent Reading\n46850 kWh\nTotal Units\n594 kWh\nPeak Units\n356 kWh\nOff-Peak Units\n238 kWh\nPeak Charges\nRs. 3,560.00\nOff-Peak Charges\nRs. 1,428.00\nFuel Charges\nRs. 712.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 302.54\nTotal Amount\nRs. 6,353.34\nAccount: CHILD-062 - Mumbai Office\nField\nValue\nPrevious Reading\n17507 kWh\nCurrent Reading\n22405 kWh\nTotal Units\n4898 kWh\nPeak Units\n2938 kWh\nOff-Peak Units\n1960 kWh\nPeak Charges\nRs. 29,380.00\nOff-Peak Charges\nRs. 11,760.00\nFuel Charges\nRs. 5,877.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,368.38\nTotal Amount\nRs. 49,735.98",
+        "character_count": 708,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 37,
+        "text": "Account: CHILD-063 - Nashik Unit\nField\nValue\nPrevious Reading\n27486 kWh\nCurrent Reading\n30772 kWh\nTotal Units\n3286 kWh\nPeak Units\n1971 kWh\nOff-Peak Units\n1315 kWh\nPeak Charges\nRs. 19,710.00\nOff-Peak Charges\nRs. 7,890.00\nFuel Charges\nRs. 3,943.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,594.66\nTotal Amount\nRs. 33,487.86\nAccount: CHILD-064 - Kolhapur Unit\nField\nValue\nPrevious Reading\n17310 kWh\nCurrent Reading\n20214 kWh\nTotal Units\n2904 kWh\nPeak Units\n1742 kWh\nOff-Peak Units\n1162 kWh\nPeak Charges\nRs. 17,420.00\nOff-Peak Charges\nRs. 6,972.00\nFuel Charges\nRs. 3,484.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,411.34\nTotal Amount\nRs. 29,638.14",
+        "character_count": 685,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 38,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 17\nAccount: CHILD-065 - Nagpur Warehouse\nField\nValue\nPrevious Reading\n38492 kWh\nCurrent Reading\n40287 kWh\nTotal Units\n1795 kWh\nPeak Units\n1077 kWh\nOff-Peak Units\n718 kWh\nPeak Charges\nRs. 10,770.00\nOff-Peak Charges\nRs. 4,308.00\nFuel Charges\nRs. 2,154.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 879.10\nTotal Amount\nRs. 18,461.10\nAccount: CHILD-066 - Aurangabad Facility\nField\nValue\nPrevious Reading\n39735 kWh\nCurrent Reading\n40261 kWh\nTotal Units\n526 kWh\nPeak Units\n315 kWh\nOff-Peak Units\n211 kWh\nPeak Charges\nRs. 3,150.00\nOff-Peak Charges\nRs. 1,266.00\nFuel Charges\nRs. 631.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 269.86\nTotal Amount\nRs. 5,667.06",
+        "character_count": 716,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 39,
+        "text": "Account: CHILD-067 - Satara Branch\nField\nValue\nPrevious Reading\n27261 kWh\nCurrent Reading\n31861 kWh\nTotal Units\n4600 kWh\nPeak Units\n2760 kWh\nOff-Peak Units\n1840 kWh\nPeak Charges\nRs. 27,600.00\nOff-Peak Charges\nRs. 11,040.00\nFuel Charges\nRs. 5,520.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,225.50\nTotal Amount\nRs. 46,735.50\nAccount: CHILD-068 - Thane Office\nField\nValue\nPrevious Reading\n21708 kWh\nCurrent Reading\n26366 kWh\nTotal Units\n4658 kWh\nPeak Units\n2794 kWh\nOff-Peak Units\n1864 kWh\nPeak Charges\nRs. 27,940.00\nOff-Peak Charges\nRs. 11,184.00\nFuel Charges\nRs. 5,589.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,253.18\nTotal Amount\nRs. 47,316.78",
+        "character_count": 688,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 40,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 18\nAccount: CHILD-069 - Solapur Unit\nField\nValue\nPrevious Reading\n16973 kWh\nCurrent Reading\n19917 kWh\nTotal Units\n2944 kWh\nPeak Units\n1766 kWh\nOff-Peak Units\n1178 kWh\nPeak Charges\nRs. 17,660.00\nOff-Peak Charges\nRs. 7,068.00\nFuel Charges\nRs. 3,532.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,430.54\nTotal Amount\nRs. 30,041.34\nAccount: CHILD-070 - Sangli Facility\nField\nValue\nPrevious Reading\n43270 kWh\nCurrent Reading\n45399 kWh\nTotal Units\n2129 kWh\nPeak Units\n1277 kWh\nOff-Peak Units\n852 kWh\nPeak Charges\nRs. 12,770.00\nOff-Peak Charges\nRs. 5,112.00\nFuel Charges\nRs. 2,554.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,039.34\nTotal Amount\nRs. 21,826.14",
+        "character_count": 719,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 41,
+        "text": "Account: CHILD-071 - Pune Plant\nField\nValue\nPrevious Reading\n20016 kWh\nCurrent Reading\n23579 kWh\nTotal Units\n3563 kWh\nPeak Units\n2137 kWh\nOff-Peak Units\n1426 kWh\nPeak Charges\nRs. 21,370.00\nOff-Peak Charges\nRs. 8,556.00\nFuel Charges\nRs. 4,275.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,727.58\nTotal Amount\nRs. 36,279.18\nAccount: CHILD-072 - Mumbai Office\nField\nValue\nPrevious Reading\n20587 kWh\nCurrent Reading\n25505 kWh\nTotal Units\n4918 kWh\nPeak Units\n2950 kWh\nOff-Peak Units\n1968 kWh\nPeak Charges\nRs. 29,500.00\nOff-Peak Charges\nRs. 11,808.00\nFuel Charges\nRs. 5,901.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,377.98\nTotal Amount\nRs. 49,937.58",
+        "character_count": 685,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 42,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 19\nAccount: CHILD-073 - Nashik Unit\nField\nValue\nPrevious Reading\n44757 kWh\nCurrent Reading\n45261 kWh\nTotal Units\n504 kWh\nPeak Units\n302 kWh\nOff-Peak Units\n202 kWh\nPeak Charges\nRs. 3,020.00\nOff-Peak Charges\nRs. 1,212.00\nFuel Charges\nRs. 604.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 259.34\nTotal Amount\nRs. 5,446.14\nAccount: CHILD-074 - Kolhapur Unit\nField\nValue\nPrevious Reading\n49252 kWh\nCurrent Reading\n52407 kWh\nTotal Units\n3155 kWh\nPeak Units\n1893 kWh\nOff-Peak Units\n1262 kWh\nPeak Charges\nRs. 18,930.00\nOff-Peak Charges\nRs. 7,572.00\nFuel Charges\nRs. 3,786.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,531.90\nTotal Amount\nRs. 32,169.90",
+        "character_count": 708,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 43,
+        "text": "Account: CHILD-075 - Nagpur Warehouse\nField\nValue\nPrevious Reading\n42021 kWh\nCurrent Reading\n42680 kWh\nTotal Units\n659 kWh\nPeak Units\n395 kWh\nOff-Peak Units\n264 kWh\nPeak Charges\nRs. 3,950.00\nOff-Peak Charges\nRs. 1,584.00\nFuel Charges\nRs. 790.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 333.74\nTotal Amount\nRs. 7,008.54\nAccount: CHILD-076 - Aurangabad Facility\nField\nValue\nPrevious Reading\n17331 kWh\nCurrent Reading\n20804 kWh\nTotal Units\n3473 kWh\nPeak Units\n2083 kWh\nOff-Peak Units\n1390 kWh\nPeak Charges\nRs. 20,830.00\nOff-Peak Charges\nRs. 8,340.00\nFuel Charges\nRs. 4,167.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,684.38\nTotal Amount\nRs. 35,371.98",
+        "character_count": 687,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 44,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 20\nAccount: CHILD-077 - Satara Branch\nField\nValue\nPrevious Reading\n30153 kWh\nCurrent Reading\n32614 kWh\nTotal Units\n2461 kWh\nPeak Units\n1476 kWh\nOff-Peak Units\n985 kWh\nPeak Charges\nRs. 14,760.00\nOff-Peak Charges\nRs. 5,910.00\nFuel Charges\nRs. 2,953.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,198.66\nTotal Amount\nRs. 25,171.86\nAccount: CHILD-078 - Thane Office\nField\nValue\nPrevious Reading\n13796 kWh\nCurrent Reading\n16269 kWh\nTotal Units\n2473 kWh\nPeak Units\n1483 kWh\nOff-Peak Units\n990 kWh\nPeak Charges\nRs. 14,830.00\nOff-Peak Charges\nRs. 5,940.00\nFuel Charges\nRs. 2,967.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,204.38\nTotal Amount\nRs. 25,291.98",
+        "character_count": 716,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 45,
+        "text": "Account: CHILD-079 - Solapur Unit\nField\nValue\nPrevious Reading\n47182 kWh\nCurrent Reading\n48327 kWh\nTotal Units\n1145 kWh\nPeak Units\n687 kWh\nOff-Peak Units\n458 kWh\nPeak Charges\nRs. 6,870.00\nOff-Peak Charges\nRs. 2,748.00\nFuel Charges\nRs. 1,374.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 567.10\nTotal Amount\nRs. 11,909.10\nAccount: CHILD-080 - Sangli Facility\nField\nValue\nPrevious Reading\n15613 kWh\nCurrent Reading\n20094 kWh\nTotal Units\n4481 kWh\nPeak Units\n2688 kWh\nOff-Peak Units\n1793 kWh\nPeak Charges\nRs. 26,880.00\nOff-Peak Charges\nRs. 10,758.00\nFuel Charges\nRs. 5,377.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,168.26\nTotal Amount\nRs. 45,533.46",
+        "character_count": 684,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 46,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 21\nAccount: CHILD-081 - Pune Plant\nField\nValue\nPrevious Reading\n14535 kWh\nCurrent Reading\n19398 kWh\nTotal Units\n4863 kWh\nPeak Units\n2917 kWh\nOff-Peak Units\n1946 kWh\nPeak Charges\nRs. 29,170.00\nOff-Peak Charges\nRs. 11,676.00\nFuel Charges\nRs. 5,835.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,351.58\nTotal Amount\nRs. 49,383.18\nAccount: CHILD-082 - Mumbai Office\nField\nValue\nPrevious Reading\n18241 kWh\nCurrent Reading\n19792 kWh\nTotal Units\n1551 kWh\nPeak Units\n930 kWh\nOff-Peak Units\n621 kWh\nPeak Charges\nRs. 9,300.00\nOff-Peak Charges\nRs. 3,726.00\nFuel Charges\nRs. 1,861.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 761.86\nTotal Amount\nRs. 15,999.06",
+        "character_count": 712,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 47,
+        "text": "Account: CHILD-083 - Nashik Unit\nField\nValue\nPrevious Reading\n41148 kWh\nCurrent Reading\n43000 kWh\nTotal Units\n1852 kWh\nPeak Units\n1111 kWh\nOff-Peak Units\n741 kWh\nPeak Charges\nRs. 11,110.00\nOff-Peak Charges\nRs. 4,446.00\nFuel Charges\nRs. 2,222.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 906.42\nTotal Amount\nRs. 19,034.82\nAccount: CHILD-084 - Kolhapur Unit\nField\nValue\nPrevious Reading\n27370 kWh\nCurrent Reading\n32192 kWh\nTotal Units\n4822 kWh\nPeak Units\n2893 kWh\nOff-Peak Units\n1929 kWh\nPeak Charges\nRs. 28,930.00\nOff-Peak Charges\nRs. 11,574.00\nFuel Charges\nRs. 5,786.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,332.02\nTotal Amount\nRs. 48,972.42",
+        "character_count": 683,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 48,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 22\nAccount: CHILD-085 - Nagpur Warehouse\nField\nValue\nPrevious Reading\n49753 kWh\nCurrent Reading\n53719 kWh\nTotal Units\n3966 kWh\nPeak Units\n2379 kWh\nOff-Peak Units\n1587 kWh\nPeak Charges\nRs. 23,790.00\nOff-Peak Charges\nRs. 9,522.00\nFuel Charges\nRs. 4,759.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,921.06\nTotal Amount\nRs. 40,342.26\nAccount: CHILD-086 - Aurangabad Facility\nField\nValue\nPrevious Reading\n23880 kWh\nCurrent Reading\n28797 kWh\nTotal Units\n4917 kWh\nPeak Units\n2950 kWh\nOff-Peak Units\n1967 kWh\nPeak Charges\nRs. 29,500.00\nOff-Peak Charges\nRs. 11,802.00\nFuel Charges\nRs. 5,900.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,377.62\nTotal Amount\nRs. 49,930.02",
+        "character_count": 729,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 49,
+        "text": "Account: CHILD-087 - Satara Branch\nField\nValue\nPrevious Reading\n23182 kWh\nCurrent Reading\n26235 kWh\nTotal Units\n3053 kWh\nPeak Units\n1831 kWh\nOff-Peak Units\n1222 kWh\nPeak Charges\nRs. 18,310.00\nOff-Peak Charges\nRs. 7,332.00\nFuel Charges\nRs. 3,663.60\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,482.78\nTotal Amount\nRs. 31,138.38\nAccount: CHILD-088 - Thane Office\nField\nValue\nPrevious Reading\n36148 kWh\nCurrent Reading\n39707 kWh\nTotal Units\n3559 kWh\nPeak Units\n2135 kWh\nOff-Peak Units\n1424 kWh\nPeak Charges\nRs. 21,350.00\nOff-Peak Charges\nRs. 8,544.00\nFuel Charges\nRs. 4,270.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,725.74\nTotal Amount\nRs. 36,240.54",
+        "character_count": 686,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 50,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 23\nAccount: CHILD-089 - Solapur Unit\nField\nValue\nPrevious Reading\n38711 kWh\nCurrent Reading\n43450 kWh\nTotal Units\n4739 kWh\nPeak Units\n2843 kWh\nOff-Peak Units\n1896 kWh\nPeak Charges\nRs. 28,430.00\nOff-Peak Charges\nRs. 11,376.00\nFuel Charges\nRs. 5,686.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,292.14\nTotal Amount\nRs. 48,134.94\nAccount: CHILD-090 - Sangli Facility\nField\nValue\nPrevious Reading\n39588 kWh\nCurrent Reading\n41079 kWh\nTotal Units\n1491 kWh\nPeak Units\n894 kWh\nOff-Peak Units\n597 kWh\nPeak Charges\nRs. 8,940.00\nOff-Peak Charges\nRs. 3,582.00\nFuel Charges\nRs. 1,789.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 733.06\nTotal Amount\nRs. 15,394.26",
+        "character_count": 716,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 51,
+        "text": "Account: CHILD-091 - Pune Plant\nField\nValue\nPrevious Reading\n26246 kWh\nCurrent Reading\n28586 kWh\nTotal Units\n2340 kWh\nPeak Units\n1404 kWh\nOff-Peak Units\n936 kWh\nPeak Charges\nRs. 14,040.00\nOff-Peak Charges\nRs. 5,616.00\nFuel Charges\nRs. 2,808.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,140.70\nTotal Amount\nRs. 23,954.70\nAccount: CHILD-092 - Mumbai Office\nField\nValue\nPrevious Reading\n14196 kWh\nCurrent Reading\n17465 kWh\nTotal Units\n3269 kWh\nPeak Units\n1961 kWh\nOff-Peak Units\n1308 kWh\nPeak Charges\nRs. 19,610.00\nOff-Peak Charges\nRs. 7,848.00\nFuel Charges\nRs. 3,922.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,586.54\nTotal Amount\nRs. 33,317.34",
+        "character_count": 683,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 52,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 24\nAccount: CHILD-093 - Nashik Unit\nField\nValue\nPrevious Reading\n11378 kWh\nCurrent Reading\n13763 kWh\nTotal Units\n2385 kWh\nPeak Units\n1431 kWh\nOff-Peak Units\n954 kWh\nPeak Charges\nRs. 14,310.00\nOff-Peak Charges\nRs. 5,724.00\nFuel Charges\nRs. 2,862.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,162.30\nTotal Amount\nRs. 24,408.30\nAccount: CHILD-094 - Kolhapur Unit\nField\nValue\nPrevious Reading\n48564 kWh\nCurrent Reading\n50868 kWh\nTotal Units\n2304 kWh\nPeak Units\n1382 kWh\nOff-Peak Units\n922 kWh\nPeak Charges\nRs. 13,820.00\nOff-Peak Charges\nRs. 5,532.00\nFuel Charges\nRs. 2,764.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,123.34\nTotal Amount\nRs. 23,590.14",
+        "character_count": 715,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 53,
+        "text": "Account: CHILD-095 - Nagpur Warehouse\nField\nValue\nPrevious Reading\n10471 kWh\nCurrent Reading\n11552 kWh\nTotal Units\n1081 kWh\nPeak Units\n648 kWh\nOff-Peak Units\n433 kWh\nPeak Charges\nRs. 6,480.00\nOff-Peak Charges\nRs. 2,598.00\nFuel Charges\nRs. 1,297.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 536.26\nTotal Amount\nRs. 11,261.46\nAccount: CHILD-096 - Aurangabad Facility\nField\nValue\nPrevious Reading\n13858 kWh\nCurrent Reading\n16233 kWh\nTotal Units\n2375 kWh\nPeak Units\n1425 kWh\nOff-Peak Units\n950 kWh\nPeak Charges\nRs. 14,250.00\nOff-Peak Charges\nRs. 5,700.00\nFuel Charges\nRs. 2,850.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,157.50\nTotal Amount\nRs. 24,307.50",
+        "character_count": 690,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 54,
+        "text": "CHILD ACCOUNT DETAILS - PAGE 25\nAccount: CHILD-097 - Satara Branch\nField\nValue\nPrevious Reading\n14417 kWh\nCurrent Reading\n15174 kWh\nTotal Units\n757 kWh\nPeak Units\n454 kWh\nOff-Peak Units\n303 kWh\nPeak Charges\nRs. 4,540.00\nOff-Peak Charges\nRs. 1,818.00\nFuel Charges\nRs. 908.40\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 380.82\nTotal Amount\nRs. 7,997.22\nAccount: CHILD-098 - Thane Office\nField\nValue\nPrevious Reading\n31654 kWh\nCurrent Reading\n32734 kWh\nTotal Units\n1080 kWh\nPeak Units\n648 kWh\nOff-Peak Units\n432 kWh\nPeak Charges\nRs. 6,480.00\nOff-Peak Charges\nRs. 2,592.00\nFuel Charges\nRs. 1,296.00\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 535.90\nTotal Amount\nRs. 11,253.90",
+        "character_count": 704,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 55,
+        "text": "Account: CHILD-099 - Solapur Unit\nField\nValue\nPrevious Reading\n43695 kWh\nCurrent Reading\n46144 kWh\nTotal Units\n2449 kWh\nPeak Units\n1469 kWh\nOff-Peak Units\n980 kWh\nPeak Charges\nRs. 14,690.00\nOff-Peak Charges\nRs. 5,880.00\nFuel Charges\nRs. 2,938.80\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 1,192.94\nTotal Amount\nRs. 25,051.74\nAccount: CHILD-100 - Sangli Facility\nField\nValue\nPrevious Reading\n28250 kWh\nCurrent Reading\n32726 kWh\nTotal Units\n4476 kWh\nPeak Units\n2685 kWh\nOff-Peak Units\n1791 kWh\nPeak Charges\nRs. 26,850.00\nOff-Peak Charges\nRs. 10,746.00\nFuel Charges\nRs. 5,371.20\nFixed Charges\nRs. 250.00\nRegulatory Fees\nRs. 100.00\nTax\nRs. 2,165.86\nTotal Amount\nRs. 45,483.06",
+        "character_count": 688,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 56,
+        "text": "TARIFF AND BILLING RULES\nCharge\nRate\nDescription\nPeak Energy\nRs. 10/kWh\nPeak consumption\nOff-Peak Energy\nRs. 6/kWh\nOff-peak consumption\nFuel Charge\nRs. 1.20/kWh\nFuel adjustment\nFixed Charge\nRs. 250\nPer child account\nRegulatory Fee\nRs. 100\nPer child account\nTax\n5%\nApplied to subtotal",
+        "character_count": 283,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 57,
+        "text": "CHARGE DEFINITIONS\nPeak Charges\nPeak units multiplied by peak tariff rate.\nOff-Peak Charges\nOff-peak units multiplied by off-peak tariff rate.\nEnergy Charges\nSum of peak and off-peak charges.\nFuel Charges\nTotal consumption multiplied by fuel rate.\nTax\nFive percent of the subtotal.\nTotal Amount\nEnergy + fuel + fixed + regulatory + tax.",
+        "character_count": 336,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    },
+    {
+        "page_number": 58,
+        "text": "RECONCILIATION AND VALIDATION NOTES\n- All account records are synthetic.\n- Each child account belongs to one parent account.\n- Total units equal peak units plus off-peak units.\n- Current meter reading equals previous reading plus total units.\n- Energy charges equal peak charges plus off-peak charges.\n- Account totals include energy, fuel, fixed and regulatory charges and tax.\n- Parent consolidated amount equals the sum of all child account amounts.\n- The tariff values are illustrative and are not official electricity tariffs.",
+        "character_count": 531,
+        "source": "utility_summary_bill.pdf",
+        "extraction_method": "digital_pdf"
+    }
+]

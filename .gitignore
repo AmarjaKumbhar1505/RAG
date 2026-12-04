@@ -1,0 +1,10 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Generated vector database (rebuild with: python -m src.indexing.embed_chunks)
+chroma_db/

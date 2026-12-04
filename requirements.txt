@@ -1,0 +1,14 @@
+# Data generation (Step 1)
+reportlab>=5.1
+pandas>=2.2
+
+# PDF text extraction (Step 2)
+pymupdf>=1.24
+
+# Embeddings + vector store (Steps 4-5)
+sentence-transformers>=6.3
+chromadb>=1.5
+
+# LLM answer generation (Step 6)
+groq>=1.7
+python-dotenv>=1.2
