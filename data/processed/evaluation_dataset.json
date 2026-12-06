@@ -1,0 +1,286 @@
+{
+  "dataset_name": "utility_bill_rag_evaluation",
+  "version": "1.0",
+  "source": "Synthetic Enterprise Utility Summary Bill, November 2026",
+  "notes": [
+    "Gold chunk IDs use the chunk_id values from account_chunks.json.",
+    "Location aggregation questions list all child-account chunks for that location as relevant evidence.",
+    "For combined questions, multiple chunks are relevant; retrieval metrics should use the complete relevant_chunk_ids set.",
+    "Expected answers are reference answers for evaluation, not mandatory wording.",
+    "The bill explicitly states that its tariff values are illustrative and not official."
+  ],
+  "metrics_to_compute": [
+    "Precision@K",
+    "Recall@K",
+    "MRR"
+  ],
+  "questions": [
+    {
+      "id": "Q01",
+      "category": "account_details",
+      "question": "What was the total electricity consumption and total amount for CHILD-001?",
+      "expected_answer": "CHILD-001 consumed 704 kWh and the total amount was Rs. 7,462.14.",
+      "relevant_chunk_ids": [
+        "chunk_CHILD-001"
+      ]
+    },
+    {
+      "id": "Q02",
+      "category": "account_details",
+      "question": "What are the previous and current meter readings for CHILD-001?",
+      "expected_answer": "The previous reading was 17,296 kWh and the current reading was 18,000 kWh.",
+      "relevant_chunk_ids": [
+        "chunk_CHILD-001"
+      ]
+    },
+    {
+      "id": "Q03",
+      "category": "account_details",
+      "question": "How many peak and off-peak units did CHILD-001 use?",
+      "expected_answer": "CHILD-001 used 422 peak units and 282 off-peak units.",
+      "relevant_chunk_ids": [
+        "chunk_CHILD-001"
+      ]
+    },
+    {
+      "id": "Q04",
+      "category": "account_details",
+      "question": "How much fuel charge was applied to CHILD-001?",
+      "expected_answer": "The fuel charge for CHILD-001 was Rs. 844.80.",
+      "relevant_chunk_ids": [
+        "chunk_CHILD-001"
+      ]
+    },
+    {
+      "id": "Q05",
+      "category": "account_details",
+      "question": "Which location is CHILD-002 associated with, and what was its total consumption?",
+      "expected_answer": "CHILD-002 belongs to Mumbai Office and consumed 2,506 kWh.",
+      "relevant_chunk_ids": [
+        "chunk_CHILD-002"
+      ]
+    },
+    {
+      "id": "Q06",
+      "category": "tariff_rules",
+      "question": "What is the peak electricity energy rate?",
+      "expected_answer": "The peak energy rate is Rs. 10 per kWh.",
+      "relevant_chunk_ids": [
+        "chunk_tariff_rules_page_56"
+      ]
+    },
+    {
+      "id": "Q07",
+      "category": "tariff_rules",
+      "question": "What is the off-peak electricity energy rate?",
+      "expected_answer": "The off-peak energy rate is Rs. 6 per kWh.",
+      "relevant_chunk_ids": [
+        "chunk_tariff_rules_page_56"
+      ]
+    },
+    {
+      "id": "Q08",
+      "category": "tariff_rules",
+      "question": "What fuel charge rate is specified in the bill?",
+      "expected_answer": "The fuel charge rate is Rs. 1.20 per kWh.",
+      "relevant_chunk_ids": [
+        "chunk_tariff_rules_page_56"
+      ]
+    },
+    {
+      "id": "Q09",
+      "category": "tariff_rules",
+      "question": "What fixed charge and regulatory fee apply to each child account?",
+      "expected_answer": "The fixed charge is Rs. 250 and the regulatory fee is Rs. 100 per child account.",
+      "relevant_chunk_ids": [
+        "chunk_tariff_rules_page_56"
+      ]
+    },
+    {
+      "id": "Q10",
+      "category": "tariff_rules",
+      "question": "What tax rate is applied to the bill subtotal?",
+      "expected_answer": "A 5% tax is applied to the subtotal.",
+      "relevant_chunk_ids": [
+        "chunk_tariff_rules_page_56",
+        "chunk_charge_definitions_page_57"
+      ]
+    },
+    {
+      "id": "Q11",
+      "category": "charge_definitions",
+      "question": "How are peak energy charges calculated?",
+      "expected_answer": "Peak charges are calculated by multiplying peak units by the peak tariff rate.",
+      "relevant_chunk_ids": [
+        "chunk_charge_definitions_page_57",
+        "chunk_tariff_rules_page_56"
+      ]
+    },
+    {
+      "id": "Q12",
+      "category": "charge_definitions",
+      "question": "How are off-peak energy charges calculated?",
+      "expected_answer": "Off-peak charges are calculated by multiplying off-peak units by the off-peak tariff rate.",
+      "relevant_chunk_ids": [
+        "chunk_charge_definitions_page_57",
+        "chunk_tariff_rules_page_56"
+      ]
+    },
+    {
+      "id": "Q13",
+      "category": "charge_definitions",
+      "question": "How is the fuel charge calculated?",
+      "expected_answer": "Fuel charges are calculated by multiplying total consumption by the fuel rate.",
+      "relevant_chunk_ids": [
+        "chunk_charge_definitions_page_57",
+        "chunk_tariff_rules_page_56"
+      ]
+    },
+    {
+      "id": "Q14",
+      "category": "charge_definitions",
+      "question": "Which components make up the total bill amount?",
+      "expected_answer": "The total amount consists of energy charges, fuel charges, fixed charges, regulatory fees, and tax.",
+      "relevant_chunk_ids": [
+        "chunk_charge_definitions_page_57"
+      ]
+    },
+    {
+      "id": "Q15",
+      "category": "charge_definitions",
+      "question": "How are energy charges calculated from peak and off-peak charges?",
+      "expected_answer": "Energy charges are the sum of peak charges and off-peak charges.",
+      "relevant_chunk_ids": [
+        "chunk_charge_definitions_page_57"
+      ]
+    },
+    {
+      "id": "Q16",
+      "category": "summary",
+      "question": "How many child accounts are included in the consolidated bill?",
+      "expected_answer": "The consolidated bill includes 100 child accounts.",
+      "relevant_chunk_ids": [
+        "chunk_billing_summary_page_2"
+      ]
+    },
+    {
+      "id": "Q17",
+      "category": "summary",
+      "question": "What is the total consolidated electricity consumption?",
+      "expected_answer": "The consolidated total consumption is 273,174 kWh.",
+      "relevant_chunk_ids": [
+        "chunk_billing_summary_page_2"
+      ]
+    },
+    {
+      "id": "Q18",
+      "category": "summary",
+      "question": "What is the consolidated amount for the parent account?",
+      "expected_answer": "The consolidated amount is Rs. 2,790,174.24.",
+      "relevant_chunk_ids": [
+        "chunk_billing_summary_page_2"
+      ]
+    },
+    {
+      "id": "Q19",
+      "category": "location_aggregation",
+      "question": "Which child accounts belong to Pune Plant?",
+      "expected_answer": "Pune Plant accounts are CHILD-001, CHILD-011, CHILD-021, CHILD-031, CHILD-041, CHILD-051, CHILD-061, CHILD-071, CHILD-081, and CHILD-091.",
+      "relevant_chunk_ids": [
+        "chunk_CHILD-001",
+        "chunk_CHILD-011",
+        "chunk_CHILD-021",
+        "chunk_CHILD-031",
+        "chunk_CHILD-041",
+        "chunk_CHILD-051",
+        "chunk_CHILD-061",
+        "chunk_CHILD-071",
+        "chunk_CHILD-081",
+        "chunk_CHILD-091"
+      ]
+    },
+    {
+      "id": "Q20",
+      "category": "location_aggregation",
+      "question": "What is the total electricity consumption for Pune Plant?",
+      "expected_answer": "Pune Plant has 10 child accounts with combined consumption of 27,413 kWh.",
+      "relevant_chunk_ids": [
+        "chunk_CHILD-001",
+        "chunk_CHILD-011",
+        "chunk_CHILD-021",
+        "chunk_CHILD-031",
+        "chunk_CHILD-041",
+        "chunk_CHILD-051",
+        "chunk_CHILD-061",
+        "chunk_CHILD-071",
+        "chunk_CHILD-081",
+        "chunk_CHILD-091"
+      ]
+    },
+    {
+      "id": "Q21",
+      "category": "location_aggregation",
+      "question": "How many child accounts are associated with Mumbai Office?",
+      "expected_answer": "Mumbai Office has 10 child accounts.",
+      "relevant_chunk_ids": [
+        "chunk_CHILD-002",
+        "chunk_CHILD-012",
+        "chunk_CHILD-022",
+        "chunk_CHILD-032",
+        "chunk_CHILD-042",
+        "chunk_CHILD-052",
+        "chunk_CHILD-062",
+        "chunk_CHILD-072",
+        "chunk_CHILD-082",
+        "chunk_CHILD-092"
+      ]
+    },
+    {
+      "id": "Q22",
+      "category": "combined",
+      "question": "Explain how electricity consumption is billed for a Pune Plant child account.",
+      "expected_answer": "Consumption is derived from meter readings; peak and off-peak units are charged at their respective rates; fuel charges are based on total units; fixed and regulatory charges are added; and 5% tax is applied to the subtotal.",
+      "relevant_chunk_ids": [
+        "chunk_CHILD-001",
+        "chunk_CHILD-011",
+        "chunk_CHILD-021",
+        "chunk_CHILD-031",
+        "chunk_CHILD-041",
+        "chunk_CHILD-051",
+        "chunk_CHILD-061",
+        "chunk_CHILD-071",
+        "chunk_CHILD-081",
+        "chunk_CHILD-091",
+        "chunk_tariff_rules_page_56",
+        "chunk_charge_definitions_page_57"
+      ]
+    },
+    {
+      "id": "Q23",
+      "category": "reconciliation",
+      "question": "What relationship should hold between current reading, previous reading, and total units?",
+      "expected_answer": "Current meter reading should equal previous meter reading plus total units.",
+      "relevant_chunk_ids": [
+        "chunk_reconciliation_notes_page_58"
+      ]
+    },
+    {
+      "id": "Q24",
+      "category": "reconciliation",
+      "question": "What validation rule connects total units, peak units, and off-peak units?",
+      "expected_answer": "Total units should equal peak units plus off-peak units.",
+      "relevant_chunk_ids": [
+        "chunk_reconciliation_notes_page_58"
+      ]
+    },
+    {
+      "id": "Q25",
+      "category": "reconciliation",
+      "question": "Are the tariff values in this utility bill official electricity tariffs?",
+      "expected_answer": "No. The tariff values are illustrative and are not official electricity tariffs.",
+      "relevant_chunk_ids": [
+        "chunk_reconciliation_notes_page_58"
+      ]
+    }
+  ]
+}

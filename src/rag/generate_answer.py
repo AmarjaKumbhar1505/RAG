@@ -30,27 +30,40 @@ the following intents:
    Example: "Show CHILD-001 details"
 
 2. location_consumption
-   The user wants consumption information or aggregate consumption
-   for all accounts belonging to a particular location.
+   The user wants consumption information, account lists, or
+   aggregate consumption for accounts belonging to a location.
    Example: "Show Pune Plant consumption"
+   Example: "Which child accounts belong to Pune Plant?"
 
 3. billing_rules
    The user wants explanations of tariff rules, peak/off-peak rates,
    billing rules, or charge definitions.
    Example: "Explain peak and off-peak electricity charges"
-   Example: "Explain billing rules for Pune Plant"
 
 4. bill_calculation
    The user explicitly wants a bill or charge calculation.
    Example: "Calculate the total bill for CHILD-001"
 
 5. combined_query
-   The user needs information from multiple data sources to answer
-   the question, such as location account data together with tariff
-   rules and charge definitions.
+   The user needs information from multiple data sources, such as
+   location account data together with tariff rules and definitions.
    Example: "Explain how Pune Plant consumption is billed"
 
-6. general
+6. parent_summary
+   The user wants consolidated billing summary information for
+   the parent account, including total consumption, total amount,
+   or number of child accounts.
+   Example: "What is the total consolidated electricity consumption?"
+   Example: "What is the consolidated amount for the parent account?"
+
+7. reconciliation
+   The user asks about reconciliation, validation rules, consistency
+   checks, or whether tariff values are illustrative or official.
+   Example: "What validation rule connects total units, peak units,
+   and off-peak units?"
+   Example: "Are these official electricity tariffs?"
+
+8. general
    The question is unrelated to the specific utility bill dataset
    or does not require retrieving its records.
 
@@ -58,22 +71,30 @@ IMPORTANT ROUTING RULES:
 
 - needs_account_data is true when a specific child account's
   information is required.
-- needs_location_data is true when actual account records for a
-  location are required.
+- needs_location_data is true when actual account records for
+  a location are required.
+- needs_parent_summary is true when consolidated parent-level
+  billing summary information is required.
+- needs_tariff is true when tariff rules are required.
+- needs_charge_definitions is true when charge definitions
+  are required.
+- needs_reconciliation is true when reconciliation notes are required.
+
 - Merely mentioning a location does NOT mean location account
   records are required.
-- For billing_rules, both needs_tariff and
-  needs_charge_definitions must be true.
+- For billing_rules, needs_tariff and
+  needs_charge_definitions must both be true.
 - For bill_calculation, tariff rules and charge definitions
   are required, and needs_calculation must be true.
-- For "Show Pune Plant consumption", needs_location_data must
-  be true, but needs_tariff and needs_charge_definitions can
-  remain false.
+- For parent_summary, needs_parent_summary must be true.
+- For reconciliation, needs_reconciliation must be true.
+- For "Which child accounts belong to Pune Plant",
+  needs_location_data must be true.
 - For "Explain billing rules for Pune Plant", retrieve tariff
-  rules and charge definitions only. Do not retrieve all Pune
-  Plant account records.
+  rules and charge definitions only.
 - For "Explain how Pune Plant consumption is billed", retrieve
   location account data, tariff rules, and charge definitions.
+- For general questions, all retrieval flags must be false.
 - Do not set needs_calculation to true unless the user actually
   asks for a calculation.
 
@@ -82,14 +103,17 @@ Return ONLY valid JSON. Do not include Markdown or explanations.
 Use exactly this JSON structure:
 
 {
-    "intent": "one of the six intents",
-    "needs_account_data": true,
+    "intent": "one of the eight intents",
+    "needs_account_data": false,
     "needs_location_data": false,
-    "needs_tariff": true,
-    "needs_charge_definitions": true,
+    "needs_parent_summary": false,
+    "needs_tariff": false,
+    "needs_charge_definitions": false,
+    "needs_reconciliation": false,
     "needs_calculation": false
 }
 """
+
 
 
 # --------------------------------------------------
@@ -117,7 +141,6 @@ def classify_query_intent(query):
 
         result = response.choices[0].message.content.strip()
 
-        # Handle a possible Markdown JSON response.
         if result.startswith("```"):
             result = result.replace("```json", "")
             result = result.replace("```", "")
@@ -131,6 +154,8 @@ def classify_query_intent(query):
             "billing_rules",
             "bill_calculation",
             "combined_query",
+            "parent_summary",
+            "reconciliation",
             "general"
         }
 
@@ -140,8 +165,10 @@ def classify_query_intent(query):
         boolean_fields = [
             "needs_account_data",
             "needs_location_data",
+            "needs_parent_summary",
             "needs_tariff",
             "needs_charge_definitions",
+            "needs_reconciliation",
             "needs_calculation"
         ]
 
@@ -151,32 +178,36 @@ def classify_query_intent(query):
                     f"Invalid or missing boolean field: {field}"
                 )
 
-        # --------------------------------------------------
-        # 4. DETERMINISTIC ROUTING RULES
-        # --------------------------------------------------
+        # Deterministic routing rules
 
         intent = classification["intent"]
 
-        # A specific account query always needs account data.
         if intent == "account_details":
             classification["needs_account_data"] = True
 
-        # A location consumption query always needs location data.
         if intent == "location_consumption":
             classification["needs_location_data"] = True
 
-        # Billing-rule questions always need both rule sections.
         if intent == "billing_rules":
             classification["needs_tariff"] = True
             classification["needs_charge_definitions"] = True
 
-        # Bill calculations require billing rules and calculation.
         if intent == "bill_calculation":
             classification["needs_tariff"] = True
             classification["needs_charge_definitions"] = True
             classification["needs_calculation"] = True
 
-        # Print final routing decision.
+        if intent == "parent_summary":
+            classification["needs_parent_summary"] = True
+
+        if intent == "reconciliation":
+            classification["needs_reconciliation"] = True
+
+        if intent == "combined_query":
+            classification["needs_location_data"] = True
+            classification["needs_tariff"] = True
+            classification["needs_charge_definitions"] = True
+
         print("\n========== QUERY CLASSIFICATION ==========")
         print(json.dumps(classification, indent=4))
 
@@ -191,8 +222,10 @@ def classify_query_intent(query):
             "intent": "general",
             "needs_account_data": False,
             "needs_location_data": False,
+            "needs_parent_summary": False,
             "needs_tariff": False,
             "needs_charge_definitions": False,
+            "needs_reconciliation": False,
             "needs_calculation": False
         }
 

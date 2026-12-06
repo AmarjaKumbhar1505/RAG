@@ -158,6 +158,25 @@ def retrieve_chunks(query, top_k=TOP_K, classification=None):
 
         print("Intent:", classification["intent"])
 
+        if classification["needs_parent_summary"]:
+            print("Retrieving parent billing summary...")
+
+            results = retrieve_filtered_chunks({
+                "section": "billing_summary"
+            })
+
+            add_results(results)
+
+        if classification["needs_reconciliation"]:
+            print("Retrieving reconciliation notes...")
+
+            results = retrieve_filtered_chunks({
+                "section": "reconciliation_notes"
+            })
+
+            add_results(results)
+
+        
         # Specific child account.
         if classification["needs_account_data"]:
 
