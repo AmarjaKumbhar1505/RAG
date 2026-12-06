@@ -8,3 +8,4 @@ __pycache__/
 
 # Generated vector database (rebuild with: python -m src.indexing.embed_chunks)
 chroma_db/
+*.egg-info/

@@ -31,7 +31,7 @@ For *why* the project is designed this way, see the [README](../README.md).
 
 Each step reads the file the step before it wrote, so **run them in order**. Steps 2, 6 and 7 are checks: they don't create anything the next step needs, but they show early if something is wrong.
 
-> **Important:** run every command from inside the `utility-ai-project` folder with the virtual environment active. Use `python -m ...` exactly as shown. Running `python src/ingestion/chunk_bill.py` fails with `ModuleNotFoundError: No module named 'src'`.
+> **Important:** run every command with the virtual environment active (`(.venv)` in your prompt). After `pip install -e .` from Step 0, `python -m src.ingestion.chunk_bill` and `python src\ingestion\chunk_bill.py` both work.
 
 ---
 
@@ -42,6 +42,7 @@ cd D:\AIML_Campusx\RAG\utility-ai-project
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+pip install -e .                    # makes the `src` package importable from anywhere
 copy .env.example .env
 ```
 
@@ -329,7 +330,7 @@ python app.py                             # 8. ask questions
 
 | Error | Cause | Fix |
 |---|---|---|
-| `ModuleNotFoundError: No module named 'src'` | Ran a file by its path, or from the wrong folder | `cd utility-ai-project`, then use `python -m src....` |
+| `ModuleNotFoundError: No module named 'src'` | Project not installed in the venv, or venv not active | Activate `.venv`, then run `pip install -e .` once from `utility-ai-project` |
 | `ModuleNotFoundError: No module named 'pymupdf'` (or `groq`, `chromadb`, …) | venv not active, or packages not installed | `.venv\Scripts\Activate.ps1`, then `pip install -r requirements.txt` |
 | `FileNotFoundError: ... extracted_pages.json` / `account_chunks.json` | Skipped an earlier step | Run the steps in order |
 | `chromadb.errors.NotFoundError: Collection [utility_bill_accounts] does not exist` | Step 5 not run yet | `python -m src.indexing.embed_chunks` |

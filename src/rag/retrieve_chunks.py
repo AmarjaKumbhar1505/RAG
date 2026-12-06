@@ -3,54 +3,37 @@ import re
 import chromadb
 from sentence_transformers import SentenceTransformer
 
-# =====================================================
-# 1. CONFIGURATION
-# =====================================================
-
 from src.config import (
     CHROMA_DB_PATH,
     COLLECTION_NAME,
-    EMBEDDING_MODEL as MODEL_NAME,
+    EMBEDDING_MODEL,
     TOP_K,
     LOCATIONS,
 )
 
 
-# =====================================================
-# 2. LOAD EMBEDDING MODEL
-# =====================================================
+# --------------------------------------------------
+# 1. INITIALIZE EMBEDDING MODEL AND CHROMADB
+# --------------------------------------------------
 
 print("Loading embedding model...")
+model = SentenceTransformer(EMBEDDING_MODEL)
 
-model = SentenceTransformer(MODEL_NAME)
+client = chromadb.PersistentClient(path=CHROMA_DB_PATH)
 
-
-# =====================================================
-# 3. CONNECT TO CHROMADB
-# =====================================================
-
-client = chromadb.PersistentClient(
-    path=CHROMA_DB_PATH
-)
-
-collection = client.get_collection(
-    name=COLLECTION_NAME
-)
+collection = client.get_collection(name=COLLECTION_NAME)
 
 print("Connected to ChromaDB!")
 print("Total stored chunks:", collection.count())
 
 
-# =====================================================
-# 4. EXTRACT ACCOUNT ID
-# =====================================================
+# --------------------------------------------------
+# 2. EXTRACT ACCOUNT ID FROM USER QUERY
+# --------------------------------------------------
 
 def extract_account_id(query):
 
-    match = re.search(
-        r"\bCHILD-\d{3}\b",
-        query.upper()
-    )
+    match = re.search(r"\bCHILD-\d{3}\b", query.upper())
 
     if match:
         return match.group(0)
@@ -58,9 +41,9 @@ def extract_account_id(query):
     return None
 
 
-# =====================================================
-# 5. EXTRACT LOCATION
-# =====================================================
+# --------------------------------------------------
+# 3. EXTRACT LOCATION FROM USER QUERY
+# --------------------------------------------------
 
 def extract_location(query):
 
@@ -72,87 +55,279 @@ def extract_location(query):
     return None
 
 
-# =====================================================
-# 6. RETRIEVAL FUNCTION
-# =====================================================
+# --------------------------------------------------
+# 4. NORMALIZE CHROMADB RESULTS
+# --------------------------------------------------
 
-def retrieve_chunks(query, top_k=TOP_K):
+def normalize_results(results):
 
-    account_id = extract_account_id(query)
+    normalized = {}
 
-    location = extract_location(query)
+    for field in ["ids", "documents", "metadatas", "distances"]:
 
-    # ---------------------------------------------
-    # CASE 1: SPECIFIC ACCOUNT ID
-    # ---------------------------------------------
+        values = results.get(field)
 
-    if account_id:
+        if values is None:
+            normalized[field] = []
+            continue
 
-        print(
-            f"\nUsing account metadata filter: {account_id}"
-        )
+        # collection.query() returns nested lists.
+        # collection.get() returns flat lists.
+        if values and isinstance(values[0], list):
+            values = values[0]
 
-        results = collection.get(
-            where={
-                "account_id": account_id
-            },
-            include=[
-                "documents",
-                "metadatas"
-            ]
-        )
+        normalized[field] = values
 
-    # ---------------------------------------------
-    # CASE 2: SPECIFIC LOCATION
-    # ---------------------------------------------
+    return normalized
 
-    elif location:
 
-        print(
-            f"\nUsing location metadata filter: {location}"
-        )
+# --------------------------------------------------
+# 5. RETRIEVE CHUNKS USING METADATA FILTERS
+# --------------------------------------------------
 
-        results = collection.get(
-            where={
-                "location": location
-            },
-            include=[
-                "documents",
-                "metadatas"
-            ]
-        )
+def retrieve_filtered_chunks(where):
 
-    # ---------------------------------------------
-    # CASE 3: NORMAL SEMANTIC SEARCH
-    # ---------------------------------------------
+    return collection.get(
+        where=where,
+        include=["documents", "metadatas"]
+    )
 
-    else:
 
-        print("\nUsing semantic similarity search")
+def retrieve_filtered_semantic_chunks(query, where, top_k=TOP_K):
+    """
+    Retrieve chunks using metadata filtering
+    followed by semantic similarity ranking.
+    """
 
-        query_embedding = model.encode(
-            query
-        ).tolist()
+    query_embedding = model.encode(query).tolist()
 
-        results = collection.query(
-            query_embeddings=[query_embedding],
-            n_results=min(
-                top_k,
-                collection.count()
-            ),
-            include=[
-                "documents",
-                "metadatas",
-                "distances"
-            ]
-        )
+    results = collection.query(
+        query_embeddings=[query_embedding],
+        n_results=min(top_k, collection.count()),
+        where=where,
+        include=["documents", "metadatas", "distances"]
+    )
 
     return results
 
+# --------------------------------------------------
+# 6. RETRIEVE CHUNKS
+# --------------------------------------------------
 
-# =====================================================
-# 7. EXTRACT TOTAL UNITS
-# =====================================================
+def retrieve_chunks(query, top_k=TOP_K, classification=None):
+
+    account_id = extract_account_id(query)
+    location = extract_location(query)
+
+    # Store retrieved chunks using their unique ChromaDB IDs.
+    # This prevents duplicate chunks during combined retrieval.
+    retrieved_chunks = {}
+
+    def add_results(results):
+
+        normalized = normalize_results(results)
+
+        ids = normalized["ids"]
+        documents = normalized["documents"]
+        metadatas = normalized["metadatas"]
+
+        for i, document in enumerate(documents):
+
+            chunk_id = ids[i] if i < len(ids) else f"unknown-{len(retrieved_chunks)}"
+
+            if chunk_id not in retrieved_chunks:
+
+                metadata = (
+                    metadatas[i]
+                    if i < len(metadatas)
+                    else {}
+                )
+
+                retrieved_chunks[chunk_id] = {
+                    "document": document,
+                    "metadata": metadata
+                }
+
+    # --------------------------------------------------
+    # ROUTE 1: CLASSIFICATION-BASED RETRIEVAL
+    # --------------------------------------------------
+
+    if classification is not None:
+
+        print("\n========== RETRIEVAL ROUTING ==========")
+
+        print("Intent:", classification["intent"])
+
+        # Specific child account.
+        if classification["needs_account_data"]:
+
+            if account_id:
+
+                print("Retrieving account:", account_id)
+
+                results = retrieve_filtered_chunks(
+                    {"account_id": account_id}
+                )
+
+                add_results(results)
+
+            else:
+                print("Warning: No child account ID found in query.")
+
+        # All accounts belonging to a location.
+        if classification["needs_location_data"]:
+
+            if location:
+
+                print("Retrieving location:", location)
+
+                results = retrieve_filtered_chunks(
+                    {"location": location}
+                )
+
+                add_results(results)
+
+            else:
+                print("Warning: No supported location found in query.")
+
+        # Tariff rules.
+        if classification["needs_tariff"]:
+            print("Retrieving tariff rules using filtered semantic search...")
+            results = retrieve_filtered_semantic_chunks(
+            query=query,
+            where={"section": "tariff_rules"},
+            top_k=top_k)
+            add_results(results)
+
+        # Charge definitions.
+        if classification["needs_charge_definitions"]:
+
+            print("Retrieving charge definitions...")
+
+            results = retrieve_filtered_chunks(
+                {"section": "charge_definitions"}
+            )
+
+            add_results(results)
+
+        # If classification requested no specific data,
+        # use semantic search as a fallback.
+        if not retrieved_chunks:
+
+            print("No filtered chunks found.")
+            print("Falling back to semantic similarity search.")
+
+            query_embedding = model.encode(query).tolist()
+
+            results = collection.query(
+                query_embeddings=[query_embedding],
+                n_results=min(top_k, collection.count()),
+                include=[
+                    "documents",
+                    "metadatas",
+                    "distances"
+                ]
+            )
+
+            add_results(results)
+
+    # --------------------------------------------------
+    # ROUTE 2: LEGACY RETRIEVAL WITHOUT CLASSIFICATION
+    # --------------------------------------------------
+
+    else:
+
+        if account_id:
+
+            print("\nUsing account metadata filter:", account_id)
+
+            results = retrieve_filtered_chunks(
+                {"account_id": account_id}
+            )
+
+            add_results(results)
+
+        elif location:
+
+            print("\nUsing location metadata filter:", location)
+
+            results = retrieve_filtered_chunks(
+                {"location": location}
+            )
+
+            add_results(results)
+
+        else:
+
+            print("\nUsing semantic similarity search")
+
+            query_embedding = model.encode(query).tolist()
+
+            results = collection.query(
+                query_embeddings=[query_embedding],
+                n_results=min(top_k, collection.count()),
+                include=[
+                    "documents",
+                    "metadatas",
+                    "distances"
+                ]
+            )
+
+            add_results(results)
+
+    # --------------------------------------------------
+    # 7. CONVERT RESULTS INTO A CONSISTENT STRUCTURE
+    # --------------------------------------------------
+
+    final_ids = []
+    final_documents = []
+    final_metadatas = []
+
+    for chunk_id, chunk in retrieved_chunks.items():
+
+        final_ids.append(chunk_id)
+        final_documents.append(chunk["document"])
+        final_metadatas.append(chunk["metadata"])
+
+    final_results = {
+        "ids": [final_ids],
+        "documents": [final_documents],
+        "metadatas": [final_metadatas]
+    }
+
+    print("\n========== RETRIEVAL SUMMARY ==========")
+    print("Total retrieved chunks:", len(final_documents))
+
+    # --------------------------------------------------
+    # 8. DEBUG OUTPUT
+    # --------------------------------------------------
+
+    for i, document in enumerate(final_documents):
+
+        print(f"\n========== RETRIEVED CHUNK {i + 1} ==========")
+        print(document)
+        print("Metadata:", final_metadatas[i])
+
+    return final_results
+
+
+# --------------------------------------------------
+# 9. GET DOCUMENTS FROM RESULTS
+# --------------------------------------------------
+
+def get_documents(results):
+
+    documents = results.get("documents", [])
+
+    if documents and isinstance(documents[0], list):
+        documents = documents[0]
+
+    return documents
+
+
+# --------------------------------------------------
+# 10. EXTRACT TOTAL UNITS FROM ACCOUNT CHUNK
+# --------------------------------------------------
 
 def extract_total_units(document):
 
@@ -164,30 +339,22 @@ def extract_total_units(document):
 
     if match:
 
-        return int(
-            match.group(1).replace(",", "")
-        )
+        return int(match.group(1).replace(",", ""))
 
     return None
 
 
-# =====================================================
-# 8. CALCULATE LOCATION CONSUMPTION
-# =====================================================
+# --------------------------------------------------
+# 11. CALCULATE LOCATION CONSUMPTION
+# --------------------------------------------------
 
 def calculate_location_consumption(results):
 
-    documents = results.get("documents", [])
-
-    # collection.get() returns a flat list.
-    # collection.query() returns a nested list.
-    if documents and isinstance(documents[0], list):
-        documents = documents[0]
+    documents = get_documents(results)
 
     total_consumption = 0
     account_count = 0
-
-    print("\n========== ACCOUNT CONSUMPTION ==========")
+    account_details = []
 
     for document in documents:
 
@@ -208,71 +375,13 @@ def calculate_location_consumption(results):
             account_count += 1
             total_consumption += units
 
-            print(
-                f"{account_id}: {units:,} kWh"
-            )
+            account_details.append({
+                "account_id": account_id,
+                "total_units": units
+            })
 
-    print("\n========== AGGREGATE RESULT ==========")
-
-    print("Accounts found:", account_count)
-
-    print(
-        f"Total consumption: {total_consumption:,} kWh"
-    )
-
-    return total_consumption
-
-
-# =====================================================
-# 9. MAIN EXECUTION
-# =====================================================
-
-if __name__ == "__main__":
-
-    query = input(
-        "\nEnter your billing question: "
-    )
-
-    results = retrieve_chunks(query)
-
-    documents = results.get("documents", [])
-
-    # Normalize query results
-    if documents and isinstance(documents[0], list):
-        documents = documents[0]
-
-    if not documents:
-
-        print("\nNo matching chunks found.")
-
-    else:
-
-        print("\n========== SEARCH RESULTS ==========")
-
-        for i, document in enumerate(documents):
-
-            print(f"\nResult {i + 1}")
-
-            print("\nDocument:")
-            print(document)
-
-            print("\nMetadata:")
-            if "metadatas" in results:
-
-                metadatas = results["metadatas"]
-
-                if metadatas and isinstance(metadatas[0], list):
-                    metadata = metadatas[0][i]
-                else:
-                    metadata = metadatas[i]
-
-                print(metadata)
-
-            print("-----------------------------------")
-
-        # Calculate consumption for location queries
-        location = extract_location(query)
-
-        if location:
-
-            calculate_location_consumption(results)
+    return {
+        "account_count": account_count,
+        "total_consumption": total_consumption,
+        "account_details": account_details
+    }

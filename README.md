@@ -159,6 +159,7 @@ cd utility-ai-project
 python -m venv .venv
 .venv\Scripts\Activate.ps1          # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
+pip install -e .                    # makes the `src` package importable from anywhere
 
 copy .env.example .env              # macOS/Linux: cp .env.example .env
 # then put your Groq key in .env (free at https://console.groq.com/keys)
@@ -170,7 +171,7 @@ The first run downloads the embedding model (~90 MB) from Hugging Face.
 
 📘 **For a step-by-step walkthrough with expected output, checks and troubleshooting, see [docs/RUN_FLOW.md](docs/RUN_FLOW.md).**
 
-Run every command **from the `utility-ai-project` folder** with `python -m` so that `src` can be imported.
+Run commands with the virtual environment active. Because of `pip install -e .`, you can run a file either way: `python -m src.rag.generate_answer` or `python src\rag\generate_answer.py`.
 
 **Build the knowledge base** (once, or after changing the PDF or the chunking):
 

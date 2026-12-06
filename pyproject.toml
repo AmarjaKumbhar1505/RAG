@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "utility-ai-project"
+version = "0.1.0"
+description = "RAG assistant for enterprise utility bills"
+requires-python = ">=3.10"
+
+# Installs the `src` package (and `scripts`) into the virtual environment,
+# so `from src.config import ...` works no matter how or where a file is run.
+[tool.setuptools.packages.find]
+include = ["src*", "scripts*"]
