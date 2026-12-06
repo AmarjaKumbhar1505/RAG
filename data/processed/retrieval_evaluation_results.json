@@ -1,0 +1,519 @@
+{
+    "total_questions": 25,
+    "metrics": {
+        "mean_precision_at_5": 0.7273333333333334,
+        "mean_recall_at_5": 0.9166666666666667,
+        "mean_reciprocal_rank": 0.94,
+        "mean_set_precision": 0.7273333333333334,
+        "mean_set_recall": 1.0
+    },
+    "question_results": [
+        {
+            "question_id": "Q22",
+            "question": "Explain how electricity consumption is billed for a Pune Plant child account.",
+            "intent": "combined_query",
+            "retrieved_ids": [
+                "chunk_CHILD-001",
+                "chunk_CHILD-011",
+                "chunk_CHILD-021",
+                "chunk_CHILD-031",
+                "chunk_CHILD-041",
+                "chunk_CHILD-051",
+                "chunk_CHILD-061",
+                "chunk_CHILD-071",
+                "chunk_CHILD-081",
+                "chunk_CHILD-091",
+                "chunk_tariff_rules_page_56",
+                "chunk_charge_definitions_page_57"
+            ],
+            "relevant_ids": [
+                "chunk_CHILD-001",
+                "chunk_CHILD-011",
+                "chunk_CHILD-021",
+                "chunk_CHILD-031",
+                "chunk_CHILD-041",
+                "chunk_CHILD-051",
+                "chunk_CHILD-061",
+                "chunk_CHILD-071",
+                "chunk_CHILD-081",
+                "chunk_CHILD-091",
+                "chunk_tariff_rules_page_56",
+                "chunk_charge_definitions_page_57"
+            ],
+            "precision_at_5": 1.0,
+            "recall_at_5": 0.4166666666666667,
+            "reciprocal_rank": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q19",
+            "question": "Which child accounts belong to Pune Plant?",
+            "intent": "location_consumption",
+            "retrieved_ids": [
+                "chunk_CHILD-001",
+                "chunk_CHILD-011",
+                "chunk_CHILD-021",
+                "chunk_CHILD-031",
+                "chunk_CHILD-041",
+                "chunk_CHILD-051",
+                "chunk_CHILD-061",
+                "chunk_CHILD-071",
+                "chunk_CHILD-081",
+                "chunk_CHILD-091"
+            ],
+            "relevant_ids": [
+                "chunk_CHILD-001",
+                "chunk_CHILD-011",
+                "chunk_CHILD-021",
+                "chunk_CHILD-031",
+                "chunk_CHILD-041",
+                "chunk_CHILD-051",
+                "chunk_CHILD-061",
+                "chunk_CHILD-071",
+                "chunk_CHILD-081",
+                "chunk_CHILD-091"
+            ],
+            "precision_at_5": 1.0,
+            "recall_at_5": 0.5,
+            "reciprocal_rank": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q20",
+            "question": "What is the total electricity consumption for Pune Plant?",
+            "intent": "location_consumption",
+            "retrieved_ids": [
+                "chunk_CHILD-001",
+                "chunk_CHILD-011",
+                "chunk_CHILD-021",
+                "chunk_CHILD-031",
+                "chunk_CHILD-041",
+                "chunk_CHILD-051",
+                "chunk_CHILD-061",
+                "chunk_CHILD-071",
+                "chunk_CHILD-081",
+                "chunk_CHILD-091"
+            ],
+            "relevant_ids": [
+                "chunk_CHILD-001",
+                "chunk_CHILD-011",
+                "chunk_CHILD-021",
+                "chunk_CHILD-031",
+                "chunk_CHILD-041",
+                "chunk_CHILD-051",
+                "chunk_CHILD-061",
+                "chunk_CHILD-071",
+                "chunk_CHILD-081",
+                "chunk_CHILD-091"
+            ],
+            "precision_at_5": 1.0,
+            "recall_at_5": 0.5,
+            "reciprocal_rank": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q21",
+            "question": "How many child accounts are associated with Mumbai Office?",
+            "intent": "location_consumption",
+            "retrieved_ids": [
+                "chunk_CHILD-002",
+                "chunk_CHILD-012",
+                "chunk_CHILD-022",
+                "chunk_CHILD-032",
+                "chunk_CHILD-042",
+                "chunk_CHILD-052",
+                "chunk_CHILD-062",
+                "chunk_CHILD-072",
+                "chunk_CHILD-082",
+                "chunk_CHILD-092"
+            ],
+            "relevant_ids": [
+                "chunk_CHILD-002",
+                "chunk_CHILD-012",
+                "chunk_CHILD-022",
+                "chunk_CHILD-032",
+                "chunk_CHILD-042",
+                "chunk_CHILD-052",
+                "chunk_CHILD-062",
+                "chunk_CHILD-072",
+                "chunk_CHILD-082",
+                "chunk_CHILD-092"
+            ],
+            "precision_at_5": 1.0,
+            "recall_at_5": 0.5,
+            "reciprocal_rank": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q01",
+            "question": "What was the total electricity consumption and total amount for CHILD-001?",
+            "intent": "account_details",
+            "retrieved_ids": [
+                "chunk_CHILD-001"
+            ],
+            "relevant_ids": [
+                "chunk_CHILD-001"
+            ],
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q02",
+            "question": "What are the previous and current meter readings for CHILD-001?",
+            "intent": "account_details",
+            "retrieved_ids": [
+                "chunk_CHILD-001"
+            ],
+            "relevant_ids": [
+                "chunk_CHILD-001"
+            ],
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q03",
+            "question": "How many peak and off-peak units did CHILD-001 use?",
+            "intent": "account_details",
+            "retrieved_ids": [
+                "chunk_CHILD-001"
+            ],
+            "relevant_ids": [
+                "chunk_CHILD-001"
+            ],
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q04",
+            "question": "How much fuel charge was applied to CHILD-001?",
+            "intent": "account_details",
+            "retrieved_ids": [
+                "chunk_CHILD-001",
+                "chunk_tariff_rules_page_56",
+                "chunk_charge_definitions_page_57"
+            ],
+            "relevant_ids": [
+                "chunk_CHILD-001"
+            ],
+            "precision_at_5": 0.3333333333333333,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 0.3333333333333333,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q05",
+            "question": "Which location is CHILD-002 associated with, and what was its total consumption?",
+            "intent": "account_details",
+            "retrieved_ids": [
+                "chunk_CHILD-002"
+            ],
+            "relevant_ids": [
+                "chunk_CHILD-002"
+            ],
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q06",
+            "question": "What is the peak electricity energy rate?",
+            "intent": "billing_rules",
+            "retrieved_ids": [
+                "chunk_tariff_rules_page_56",
+                "chunk_charge_definitions_page_57"
+            ],
+            "relevant_ids": [
+                "chunk_tariff_rules_page_56"
+            ],
+            "precision_at_5": 0.5,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 0.5,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q07",
+            "question": "What is the off-peak electricity energy rate?",
+            "intent": "billing_rules",
+            "retrieved_ids": [
+                "chunk_tariff_rules_page_56",
+                "chunk_charge_definitions_page_57"
+            ],
+            "relevant_ids": [
+                "chunk_tariff_rules_page_56"
+            ],
+            "precision_at_5": 0.5,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 0.5,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q08",
+            "question": "What fuel charge rate is specified in the bill?",
+            "intent": "billing_rules",
+            "retrieved_ids": [
+                "chunk_tariff_rules_page_56",
+                "chunk_charge_definitions_page_57"
+            ],
+            "relevant_ids": [
+                "chunk_tariff_rules_page_56"
+            ],
+            "precision_at_5": 0.5,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 0.5,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q09",
+            "question": "What fixed charge and regulatory fee apply to each child account?",
+            "intent": "general",
+            "retrieved_ids": [
+                "chunk_reconciliation_notes_page_58",
+                "chunk_tariff_rules_page_56",
+                "chunk_CHILD-032",
+                "chunk_CHILD-002",
+                "chunk_CHILD-057"
+            ],
+            "relevant_ids": [
+                "chunk_tariff_rules_page_56"
+            ],
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 0.5,
+            "set_precision": 0.2,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q10",
+            "question": "What tax rate is applied to the bill subtotal?",
+            "intent": "general",
+            "retrieved_ids": [
+                "chunk_tariff_rules_page_56",
+                "chunk_charge_definitions_page_57",
+                "chunk_CHILD-098",
+                "chunk_CHILD-048",
+                "chunk_CHILD-038"
+            ],
+            "relevant_ids": [
+                "chunk_tariff_rules_page_56",
+                "chunk_charge_definitions_page_57"
+            ],
+            "precision_at_5": 0.4,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 0.4,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q11",
+            "question": "How are peak energy charges calculated?",
+            "intent": "billing_rules",
+            "retrieved_ids": [
+                "chunk_tariff_rules_page_56",
+                "chunk_charge_definitions_page_57"
+            ],
+            "relevant_ids": [
+                "chunk_charge_definitions_page_57",
+                "chunk_tariff_rules_page_56"
+            ],
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q12",
+            "question": "How are off-peak energy charges calculated?",
+            "intent": "billing_rules",
+            "retrieved_ids": [
+                "chunk_tariff_rules_page_56",
+                "chunk_charge_definitions_page_57"
+            ],
+            "relevant_ids": [
+                "chunk_charge_definitions_page_57",
+                "chunk_tariff_rules_page_56"
+            ],
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q13",
+            "question": "How is the fuel charge calculated?",
+            "intent": "billing_rules",
+            "retrieved_ids": [
+                "chunk_tariff_rules_page_56",
+                "chunk_charge_definitions_page_57"
+            ],
+            "relevant_ids": [
+                "chunk_charge_definitions_page_57",
+                "chunk_tariff_rules_page_56"
+            ],
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q14",
+            "question": "Which components make up the total bill amount?",
+            "intent": "billing_rules",
+            "retrieved_ids": [
+                "chunk_tariff_rules_page_56",
+                "chunk_charge_definitions_page_57"
+            ],
+            "relevant_ids": [
+                "chunk_charge_definitions_page_57"
+            ],
+            "precision_at_5": 0.5,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 0.5,
+            "set_precision": 0.5,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q15",
+            "question": "How are energy charges calculated from peak and off-peak charges?",
+            "intent": "billing_rules",
+            "retrieved_ids": [
+                "chunk_tariff_rules_page_56",
+                "chunk_charge_definitions_page_57"
+            ],
+            "relevant_ids": [
+                "chunk_charge_definitions_page_57"
+            ],
+            "precision_at_5": 0.5,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 0.5,
+            "set_precision": 0.5,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q16",
+            "question": "How many child accounts are included in the consolidated bill?",
+            "intent": "parent_summary",
+            "retrieved_ids": [
+                "chunk_billing_summary_page_2",
+                "chunk_billing_summary_page_3",
+                "chunk_billing_summary_page_4",
+                "chunk_billing_summary_page_5"
+            ],
+            "relevant_ids": [
+                "chunk_billing_summary_page_2"
+            ],
+            "precision_at_5": 0.25,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 0.25,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q17",
+            "question": "What is the total consolidated electricity consumption?",
+            "intent": "parent_summary",
+            "retrieved_ids": [
+                "chunk_billing_summary_page_2",
+                "chunk_billing_summary_page_3",
+                "chunk_billing_summary_page_4",
+                "chunk_billing_summary_page_5"
+            ],
+            "relevant_ids": [
+                "chunk_billing_summary_page_2"
+            ],
+            "precision_at_5": 0.25,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 0.25,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q18",
+            "question": "What is the consolidated amount for the parent account?",
+            "intent": "parent_summary",
+            "retrieved_ids": [
+                "chunk_billing_summary_page_2",
+                "chunk_billing_summary_page_3",
+                "chunk_billing_summary_page_4",
+                "chunk_billing_summary_page_5"
+            ],
+            "relevant_ids": [
+                "chunk_billing_summary_page_2"
+            ],
+            "precision_at_5": 0.25,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 0.25,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q23",
+            "question": "What relationship should hold between current reading, previous reading, and total units?",
+            "intent": "reconciliation",
+            "retrieved_ids": [
+                "chunk_reconciliation_notes_page_58"
+            ],
+            "relevant_ids": [
+                "chunk_reconciliation_notes_page_58"
+            ],
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q24",
+            "question": "What validation rule connects total units, peak units, and off-peak units?",
+            "intent": "reconciliation",
+            "retrieved_ids": [
+                "chunk_reconciliation_notes_page_58"
+            ],
+            "relevant_ids": [
+                "chunk_reconciliation_notes_page_58"
+            ],
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0
+        },
+        {
+            "question_id": "Q25",
+            "question": "Are the tariff values in this utility bill official electricity tariffs?",
+            "intent": "reconciliation",
+            "retrieved_ids": [
+                "chunk_reconciliation_notes_page_58"
+            ],
+            "relevant_ids": [
+                "chunk_reconciliation_notes_page_58"
+            ],
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "reciprocal_rank": 1.0,
+            "set_precision": 1.0,
+            "set_recall": 1.0
+        }
+    ]
+}

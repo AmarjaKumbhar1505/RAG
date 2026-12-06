@@ -1,23 +1,33 @@
+
 import os
 import json
+import re
+
 from dotenv import load_dotenv
 from groq import Groq
 
 from src.config import LLM_MODEL, PROJECT_ROOT
 
 
-# --------------------------------------------------
+# ============================================================
 # 1. LOAD ENVIRONMENT VARIABLES AND INITIALIZE GROQ
-# --------------------------------------------------
+# ============================================================
 
 load_dotenv(PROJECT_ROOT / ".env")
 
-client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+api_key = os.getenv("GROQ_API_KEY")
+
+if not api_key:
+    raise ValueError(
+        "GROQ_API_KEY not found. Please check your .env file."
+    )
+
+client = Groq(api_key=api_key)
 
 
-# --------------------------------------------------
+# ============================================================
 # 2. INTENT CLASSIFICATION PROMPT
-# --------------------------------------------------
+# ============================================================
 
 INTENT_CLASSIFICATION_PROMPT = """
 You are an intent classifier for a utility billing RAG application.
@@ -53,15 +63,10 @@ the following intents:
    The user wants consolidated billing summary information for
    the parent account, including total consumption, total amount,
    or number of child accounts.
-   Example: "What is the total consolidated electricity consumption?"
-   Example: "What is the consolidated amount for the parent account?"
 
 7. reconciliation
    The user asks about reconciliation, validation rules, consistency
    checks, or whether tariff values are illustrative or official.
-   Example: "What validation rule connects total units, peak units,
-   and off-peak units?"
-   Example: "Are these official electricity tariffs?"
 
 8. general
    The question is unrelated to the specific utility bill dataset
@@ -84,8 +89,8 @@ IMPORTANT ROUTING RULES:
   records are required.
 - For billing_rules, needs_tariff and
   needs_charge_definitions must both be true.
-- For bill_calculation, tariff rules and charge definitions
-  are required, and needs_calculation must be true.
+- For bill_calculation, account data, tariff rules, and charge
+  definitions are required, and needs_calculation must be true.
 - For parent_summary, needs_parent_summary must be true.
 - For reconciliation, needs_reconciliation must be true.
 - For "Which child accounts belong to Pune Plant",
@@ -115,14 +120,83 @@ Use exactly this JSON structure:
 """
 
 
-
-# --------------------------------------------------
+# ============================================================
 # 3. CLASSIFY USER QUERY
-# --------------------------------------------------
+# ============================================================
 
 def classify_query_intent(query):
 
+    normalized_query = query.lower()
+
+    account_id_match = re.search(
+        r"\bCHILD-\d{3}\b",
+        query,
+        re.IGNORECASE
+    )
+
+    # --------------------------------------------------------
+    # Deterministic routing for explicit account calculations
+    # --------------------------------------------------------
+
+    calculation_keywords = [
+        "calculate",
+        "compute",
+        "work out",
+        "recalculate"
+    ]
+
+    if (
+        account_id_match
+        and any(
+            keyword in normalized_query
+            for keyword in calculation_keywords
+        )
+    ):
+
+        classification = {
+            "intent": "bill_calculation",
+            "needs_account_data": True,
+            "needs_location_data": False,
+            "needs_parent_summary": False,
+            "needs_tariff": True,
+            "needs_charge_definitions": True,
+            "needs_reconciliation": False,
+            "needs_calculation": True
+        }
+
+        print("\n========== QUERY CLASSIFICATION ==========")
+        print(json.dumps(classification, indent=4))
+
+        return classification
+
+    # --------------------------------------------------------
+    # Deterministic routing for account detail queries
+    # --------------------------------------------------------
+
+    if account_id_match:
+
+        classification = {
+            "intent": "account_details",
+            "needs_account_data": True,
+            "needs_location_data": False,
+            "needs_parent_summary": False,
+            "needs_tariff": False,
+            "needs_charge_definitions": False,
+            "needs_reconciliation": False,
+            "needs_calculation": False
+        }
+
+        print("\n========== QUERY CLASSIFICATION ==========")
+        print(json.dumps(classification, indent=4))
+
+        return classification
+
+    # --------------------------------------------------------
+    # LLM-based classification for other questions
+    # --------------------------------------------------------
+
     try:
+
         response = client.chat.completions.create(
             model=LLM_MODEL,
             messages=[
@@ -136,15 +210,30 @@ def classify_query_intent(query):
                 }
             ],
             temperature=0,
-            max_completion_tokens=300
+            max_completion_tokens=500
         )
 
-        result = response.choices[0].message.content.strip()
+        result = response.choices[0].message.content
 
+        if not result or not result.strip():
+            raise ValueError(
+                "The intent classifier returned an empty response."
+            )
+
+        result = result.strip()
+
+        # Remove Markdown code fences if returned
         if result.startswith("```"):
-            result = result.replace("```json", "")
-            result = result.replace("```", "")
-            result = result.strip()
+            result = re.sub(
+                r"^```(?:json)?\s*",
+                "",
+                result
+            )
+            result = re.sub(
+                r"\s*```$",
+                "",
+                result
+            )
 
         classification = json.loads(result)
 
@@ -173,37 +262,41 @@ def classify_query_intent(query):
         ]
 
         for field in boolean_fields:
+
             if not isinstance(classification.get(field), bool):
                 raise ValueError(
                     f"Invalid or missing boolean field: {field}"
                 )
 
-        # Deterministic routing rules
+        # ----------------------------------------------------
+        # Apply deterministic routing safeguards
+        # ----------------------------------------------------
 
         intent = classification["intent"]
 
         if intent == "account_details":
             classification["needs_account_data"] = True
 
-        if intent == "location_consumption":
+        elif intent == "location_consumption":
             classification["needs_location_data"] = True
 
-        if intent == "billing_rules":
+        elif intent == "billing_rules":
             classification["needs_tariff"] = True
             classification["needs_charge_definitions"] = True
 
-        if intent == "bill_calculation":
+        elif intent == "bill_calculation":
+            classification["needs_account_data"] = True
             classification["needs_tariff"] = True
             classification["needs_charge_definitions"] = True
             classification["needs_calculation"] = True
 
-        if intent == "parent_summary":
+        elif intent == "parent_summary":
             classification["needs_parent_summary"] = True
 
-        if intent == "reconciliation":
+        elif intent == "reconciliation":
             classification["needs_reconciliation"] = True
 
-        if intent == "combined_query":
+        elif intent == "combined_query":
             classification["needs_location_data"] = True
             classification["needs_tariff"] = True
             classification["needs_charge_definitions"] = True
@@ -230,32 +323,33 @@ def classify_query_intent(query):
         }
 
 
-# --------------------------------------------------
-# 5. GENERATE ANSWER USING GROQ
-# --------------------------------------------------
+# ============================================================
+# 4. GENERATE ANSWER USING GROQ
+# ============================================================
 
 def generate_answer(context, question):
 
     prompt = f"""
-    Answer the user's question using only the context provided below.
+Answer the user's question using only the context provided below.
 
-    Follow these rules:
-    1. Use only the information available in the context.
-    2. Do not invent account values, rates, or billing rules.
-    3. If the answer is not available in the context,
-       clearly say that the information is not available.
-    4. If a calculation result is provided in the context,
-       use that result instead of recalculating it.
-    5. Present the answer clearly and directly.
+Follow these rules:
 
-    CONTEXT:
-    {context}
+1. Use only the information available in the context.
+2. Do not invent account values, rates, or billing rules.
+3. If the answer is not available in the context,
+   clearly say that the information is not available.
+4. If a calculation result is provided in the context,
+   use that result instead of recalculating it.
+5. Present the answer clearly and directly.
 
-    QUESTION:
-    {question}
+CONTEXT:
+{context}
 
-    ANSWER:
-    """
+QUESTION:
+{question}
+
+ANSWER:
+"""
 
     response = client.chat.completions.create(
         model=LLM_MODEL,
@@ -278,22 +372,28 @@ def generate_answer(context, question):
 
     answer = response.choices[0].message.content
 
+    if not answer:
+        return "Unable to generate an answer."
+
     return answer.strip()
 
 
-# --------------------------------------------------
-# 6. TEST INTENT CLASSIFICATION AND ANSWER GENERATION
-# --------------------------------------------------
+# ============================================================
+# 5. TEST INTENT CLASSIFICATION AND ANSWER GENERATION
+# ============================================================
 
 if __name__ == "__main__":
 
     test_queries = [
         "Show CHILD-001 details",
+        "What was the total electricity consumption and total amount for CHILD-001?",
+        "Calculate the total bill for CHILD-001",
         "Show Pune Plant consumption",
         "Explain peak and off-peak electricity charges",
-        "Calculate the total bill for CHILD-001",
         "Explain billing rules for Pune Plant",
         "Explain how Pune Plant consumption is billed",
+        "What is the total consolidated electricity consumption?",
+        "Are these official electricity tariffs?",
         "What is electricity billing?"
     ]
 
@@ -307,15 +407,16 @@ if __name__ == "__main__":
 
         print("Predicted Intent:", classification["intent"])
 
-    # Test answer generation separately.
+    # Test answer generation separately
+
     sample_context = """
-    Account: CHILD-001
-    Location: Pune Plant
-    Total Units: 704 kWh
-    Peak Charges: Rs. 4,220.00
-    Off-Peak Charges: Rs. 1,692.00
-    Total Amount: Rs. 7,462.14
-    """
+Account: CHILD-001
+Location: Pune Plant
+Total Units: 704 kWh
+Peak Charges: Rs. 4,220.00
+Off-Peak Charges: Rs. 1,692.00
+Total Amount: Rs. 7,462.14
+"""
 
     question = "What is the total amount for CHILD-001?"
 
