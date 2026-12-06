@@ -201,13 +201,12 @@ def retrieve_chunks(query, top_k=TOP_K, classification=None):
 
         # Charge definitions.
         if classification["needs_charge_definitions"]:
-
-            print("Retrieving charge definitions...")
-
-            results = retrieve_filtered_chunks(
-                {"section": "charge_definitions"}
+            print("Retrieving charge definitions using filtered semantic search...")
+            results = retrieve_filtered_semantic_chunks(
+                query=query,
+                where={"section": "charge_definitions"},
+                top_k=top_k
             )
-
             add_results(results)
 
         # If classification requested no specific data,
